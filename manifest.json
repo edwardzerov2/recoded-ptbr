@@ -1,0 +1,5918 @@
+[
+  {
+    "id": 105,
+    "path": "dbgfont.dat",
+    "offset": 1614336,
+    "size": 8192
+  },
+  {
+    "id": 106,
+    "path": "font_eu_08_all.nftr",
+    "offset": 1622528,
+    "size": 55772
+  },
+  {
+    "id": 107,
+    "path": "font_eu_10all.nftr",
+    "offset": 1678336,
+    "size": 75736
+  },
+  {
+    "id": 108,
+    "path": "font_jp_08_all.nftr",
+    "offset": 1754112,
+    "size": 55744
+  },
+  {
+    "id": 109,
+    "path": "font_jp_10all.nftr",
+    "offset": 1809920,
+    "size": 75676
+  },
+  {
+    "id": 110,
+    "path": "pc.pak",
+    "offset": 1885696,
+    "size": 87168
+  },
+  {
+    "id": 111,
+    "path": "ba/ch/da.z",
+    "offset": 212850688,
+    "size": 2967
+  },
+  {
+    "id": 112,
+    "path": "ba/ch/mp.z",
+    "offset": 212853760,
+    "size": 1050
+  },
+  {
+    "id": 113,
+    "path": "ba/ch/se.p2",
+    "offset": 212855296,
+    "size": 4096
+  },
+  {
+    "id": 114,
+    "path": "ba/ch/sp.z",
+    "offset": 212859392,
+    "size": 984
+  },
+  {
+    "id": 115,
+    "path": "ba/ch/do/am.p2",
+    "offset": 227267072,
+    "size": 35328
+  },
+  {
+    "id": 116,
+    "path": "ba/ch/do/ci.b.z",
+    "offset": 227302400,
+    "size": 382
+  },
+  {
+    "id": 117,
+    "path": "ba/ch/do/cp.b.z",
+    "offset": 227302912,
+    "size": 53
+  },
+  {
+    "id": 118,
+    "path": "ba/ch/do/def.p.z",
+    "offset": 227303424,
+    "size": 59052
+  },
+  {
+    "id": 119,
+    "path": "ba/ch/do/dk.p2",
+    "offset": 227362816,
+    "size": 20992
+  },
+  {
+    "id": 120,
+    "path": "ba/ch/do/etc.p.z",
+    "offset": 227383808,
+    "size": 21029
+  },
+  {
+    "id": 121,
+    "path": "ba/ch/do/jp.p.z",
+    "offset": 227405312,
+    "size": 9395
+  },
+  {
+    "id": 122,
+    "path": "ba/ch/do/mdl0.p.z",
+    "offset": 227415040,
+    "size": 5944
+  },
+  {
+    "id": 123,
+    "path": "ba/ch/do/mov.p.z",
+    "offset": 227421184,
+    "size": 795
+  },
+  {
+    "id": 124,
+    "path": "ba/ch/do/tex0.z",
+    "offset": 227422208,
+    "size": 10258
+  },
+  {
+    "id": 125,
+    "path": "ba/ch/do/w_.p2",
+    "offset": 227432960,
+    "size": 133632
+  },
+  {
+    "id": 126,
+    "path": "ba/ch/do/wp.b.z",
+    "offset": 227566592,
+    "size": 25
+  },
+  {
+    "id": 127,
+    "path": "ba/ch/go/am.p2",
+    "offset": 226934272,
+    "size": 66048
+  },
+  {
+    "id": 128,
+    "path": "ba/ch/go/ci.b.z",
+    "offset": 227000320,
+    "size": 894
+  },
+  {
+    "id": 129,
+    "path": "ba/ch/go/cp.b.z",
+    "offset": 227001344,
+    "size": 55
+  },
+  {
+    "id": 130,
+    "path": "ba/ch/go/def.p.z",
+    "offset": 227001856,
+    "size": 80808
+  },
+  {
+    "id": 131,
+    "path": "ba/ch/go/etc.p.z",
+    "offset": 227082752,
+    "size": 20150
+  },
+  {
+    "id": 132,
+    "path": "ba/ch/go/jp.p.z",
+    "offset": 227103232,
+    "size": 11774
+  },
+  {
+    "id": 133,
+    "path": "ba/ch/go/mdl0.p.z",
+    "offset": 227115008,
+    "size": 7143
+  },
+  {
+    "id": 134,
+    "path": "ba/ch/go/mov.p.z",
+    "offset": 227122176,
+    "size": 1216
+  },
+  {
+    "id": 135,
+    "path": "ba/ch/go/tex0.z",
+    "offset": 227123712,
+    "size": 9109
+  },
+  {
+    "id": 136,
+    "path": "ba/ch/go/w_.p2",
+    "offset": 227132928,
+    "size": 133632
+  },
+  {
+    "id": 137,
+    "path": "ba/ch/go/wp.b.z",
+    "offset": 227266560,
+    "size": 25
+  },
+  {
+    "id": 138,
+    "path": "ba/ch/so/ab.p.z",
+    "offset": 225515008,
+    "size": 31957
+  },
+  {
+    "id": 139,
+    "path": "ba/ch/so/ab2.p.z",
+    "offset": 225547264,
+    "size": 16211
+  },
+  {
+    "id": 140,
+    "path": "ba/ch/so/am.p2",
+    "offset": 225563648,
+    "size": 503808
+  },
+  {
+    "id": 141,
+    "path": "ba/ch/so/asy00.p.z",
+    "offset": 226067456,
+    "size": 4001
+  },
+  {
+    "id": 142,
+    "path": "ba/ch/so/ci.b.z",
+    "offset": 226071552,
+    "size": 7196
+  },
+  {
+    "id": 143,
+    "path": "ba/ch/so/cp.b.z",
+    "offset": 226079232,
+    "size": 249
+  },
+  {
+    "id": 144,
+    "path": "ba/ch/so/def.p.z",
+    "offset": 226079744,
+    "size": 58060
+  },
+  {
+    "id": 145,
+    "path": "ba/ch/so/dk.p2",
+    "offset": 226138112,
+    "size": 169472
+  },
+  {
+    "id": 146,
+    "path": "ba/ch/so/etc.p.z",
+    "offset": 226307584,
+    "size": 7807
+  },
+  {
+    "id": 147,
+    "path": "ba/ch/so/etc2.p.z",
+    "offset": 226315776,
+    "size": 75301
+  },
+  {
+    "id": 148,
+    "path": "ba/ch/so/hjp.p.z",
+    "offset": 226391552,
+    "size": 10414
+  },
+  {
+    "id": 149,
+    "path": "ba/ch/so/jp.p.z",
+    "offset": 226402304,
+    "size": 10411
+  },
+  {
+    "id": 150,
+    "path": "ba/ch/so/la.p.z",
+    "offset": 226413056,
+    "size": 10459
+  },
+  {
+    "id": 151,
+    "path": "ba/ch/so/mdl0.p.z",
+    "offset": 226423808,
+    "size": 11258
+  },
+  {
+    "id": 152,
+    "path": "ba/ch/so/mov.p.z",
+    "offset": 226435072,
+    "size": 9320
+  },
+  {
+    "id": 153,
+    "path": "ba/ch/so/ref.p.z",
+    "offset": 226444800,
+    "size": 12266
+  },
+  {
+    "id": 154,
+    "path": "ba/ch/so/spe.p.z",
+    "offset": 226457088,
+    "size": 19296
+  },
+  {
+    "id": 155,
+    "path": "ba/ch/so/st00.p.z",
+    "offset": 226476544,
+    "size": 4240
+  },
+  {
+    "id": 156,
+    "path": "ba/ch/so/st01.p.z",
+    "offset": 226481152,
+    "size": 5721
+  },
+  {
+    "id": 157,
+    "path": "ba/ch/so/t_m.p.z",
+    "offset": 226487296,
+    "size": 320
+  },
+  {
+    "id": 158,
+    "path": "ba/ch/so/tex0.z",
+    "offset": 226487808,
+    "size": 24550
+  },
+  {
+    "id": 159,
+    "path": "ba/ch/so/w_.p2",
+    "offset": 226512384,
+    "size": 419328
+  },
+  {
+    "id": 160,
+    "path": "ba/ch/so/wd00.z",
+    "offset": 226931712,
+    "size": 812
+  },
+  {
+    "id": 161,
+    "path": "ba/ch/so/wd00_tx.z",
+    "offset": 226932736,
+    "size": 631
+  },
+  {
+    "id": 162,
+    "path": "ba/ch/so/wp.b.z",
+    "offset": 226933760,
+    "size": 116
+  },
+  {
+    "id": 163,
+    "path": "ba/ch/so_st/ab.p.z",
+    "offset": 227567104,
+    "size": 20116
+  },
+  {
+    "id": 164,
+    "path": "ba/ch/so_st/etc.p.z",
+    "offset": 227587584,
+    "size": 48650
+  },
+  {
+    "id": 165,
+    "path": "ba/ch/so_st/mdl0.p.z",
+    "offset": 227636736,
+    "size": 11237
+  },
+  {
+    "id": 166,
+    "path": "ba/ch/so_st/mov.p.z",
+    "offset": 227648000,
+    "size": 462
+  },
+  {
+    "id": 167,
+    "path": "ba/ch/so_st/shooting.p.z",
+    "offset": 227648512,
+    "size": 64170
+  },
+  {
+    "id": 168,
+    "path": "ba/ch/so_st/tex0.z",
+    "offset": 227713024,
+    "size": 24550
+  },
+  {
+    "id": 169,
+    "path": "ba/ef/as.p2",
+    "offset": 224654848,
+    "size": 1024
+  },
+  {
+    "id": 170,
+    "path": "ba/ef/dbhit.z",
+    "offset": 224655872,
+    "size": 1341
+  },
+  {
+    "id": 171,
+    "path": "ba/ef/dbhit_tx.z",
+    "offset": 224657408,
+    "size": 1702
+  },
+  {
+    "id": 172,
+    "path": "ba/ef/ef.p2",
+    "offset": 224659456,
+    "size": 58368
+  },
+  {
+    "id": 173,
+    "path": "ba/ef/info.p.z",
+    "offset": 224717824,
+    "size": 1300
+  },
+  {
+    "id": 174,
+    "path": "ba/ef/mi_de.z",
+    "offset": 224719360,
+    "size": 381
+  },
+  {
+    "id": 175,
+    "path": "ba/ef/mi_de_tx.z",
+    "offset": 224719872,
+    "size": 238
+  },
+  {
+    "id": 176,
+    "path": "ba/ef/mi_en.z",
+    "offset": 224720384,
+    "size": 401
+  },
+  {
+    "id": 177,
+    "path": "ba/ef/mi_en_tx.z",
+    "offset": 224720896,
+    "size": 248
+  },
+  {
+    "id": 178,
+    "path": "ba/ef/mi_es.z",
+    "offset": 224721408,
+    "size": 380
+  },
+  {
+    "id": 179,
+    "path": "ba/ef/mi_es_tx.z",
+    "offset": 224721920,
+    "size": 229
+  },
+  {
+    "id": 180,
+    "path": "ba/ef/mi_fr.z",
+    "offset": 224722432,
+    "size": 381
+  },
+  {
+    "id": 181,
+    "path": "ba/ef/mi_fr_tx.z",
+    "offset": 224722944,
+    "size": 244
+  },
+  {
+    "id": 182,
+    "path": "ba/ef/mi_it.z",
+    "offset": 224723456,
+    "size": 381
+  },
+  {
+    "id": 183,
+    "path": "ba/ef/mi_it_tx.z",
+    "offset": 224723968,
+    "size": 223
+  },
+  {
+    "id": 184,
+    "path": "ba/ef/sh.bin",
+    "offset": 224724480,
+    "size": 712
+  },
+  {
+    "id": 185,
+    "path": "ba/ef/st_de.p.z",
+    "offset": 224725504,
+    "size": 1197
+  },
+  {
+    "id": 186,
+    "path": "ba/ef/st_en.p.z",
+    "offset": 224727040,
+    "size": 1166
+  },
+  {
+    "id": 187,
+    "path": "ba/ef/st_es.p.z",
+    "offset": 224728576,
+    "size": 1169
+  },
+  {
+    "id": 188,
+    "path": "ba/ef/st_fr.p.z",
+    "offset": 224730112,
+    "size": 1173
+  },
+  {
+    "id": 189,
+    "path": "ba/ef/st_it.p.z",
+    "offset": 224731648,
+    "size": 1166
+  },
+  {
+    "id": 190,
+    "path": "ba/ef/st_ta.p.z",
+    "offset": 224733184,
+    "size": 823
+  },
+  {
+    "id": 191,
+    "path": "ba/ef/st_tam.p.z",
+    "offset": 224734208,
+    "size": 342
+  },
+  {
+    "id": 192,
+    "path": "ba/ef/stef.p2",
+    "offset": 224734720,
+    "size": 54272
+  },
+  {
+    "id": 193,
+    "path": "ba/ef/ta.p.z",
+    "offset": 224788992,
+    "size": 825
+  },
+  {
+    "id": 194,
+    "path": "ba/ef/dk/dk.p2",
+    "offset": 224967168,
+    "size": 293888
+  },
+  {
+    "id": 195,
+    "path": "ba/ef/fn/br.p2",
+    "offset": 224790016,
+    "size": 9728
+  },
+  {
+    "id": 196,
+    "path": "ba/ef/fn/bz.p2",
+    "offset": 224799744,
+    "size": 18432
+  },
+  {
+    "id": 197,
+    "path": "ba/ef/fn/db.p2",
+    "offset": 224818176,
+    "size": 14336
+  },
+  {
+    "id": 198,
+    "path": "ba/ef/fn/df.p2",
+    "offset": 224832512,
+    "size": 8704
+  },
+  {
+    "id": 199,
+    "path": "ba/ef/fn/dt.p2",
+    "offset": 224841216,
+    "size": 13312
+  },
+  {
+    "id": 200,
+    "path": "ba/ef/fn/eb.p2",
+    "offset": 224854528,
+    "size": 6656
+  },
+  {
+    "id": 201,
+    "path": "ba/ef/fn/hl.p2",
+    "offset": 224861184,
+    "size": 12800
+  },
+  {
+    "id": 202,
+    "path": "ba/ef/fn/mf.p2",
+    "offset": 224873984,
+    "size": 12800
+  },
+  {
+    "id": 203,
+    "path": "ba/ef/fn/mr.p2",
+    "offset": 224886784,
+    "size": 8704
+  },
+  {
+    "id": 204,
+    "path": "ba/ef/fn/sr.p2",
+    "offset": 224895488,
+    "size": 7680
+  },
+  {
+    "id": 205,
+    "path": "ba/ef/fn/ss.p2",
+    "offset": 224903168,
+    "size": 7680
+  },
+  {
+    "id": 206,
+    "path": "ba/ef/fn/tr.p2",
+    "offset": 224910848,
+    "size": 22528
+  },
+  {
+    "id": 207,
+    "path": "ba/ef/fn/vt.p2",
+    "offset": 224933376,
+    "size": 6656
+  },
+  {
+    "id": 208,
+    "path": "ba/ef/fn/w7.p2",
+    "offset": 224940032,
+    "size": 27136
+  },
+  {
+    "id": 209,
+    "path": "ba/ma/ma.p2",
+    "offset": 225261056,
+    "size": 253952
+  },
+  {
+    "id": 210,
+    "path": "ba/tr/tr",
+    "offset": 212844032,
+    "size": 6656
+  },
+  {
+    "id": 211,
+    "path": "clear/clear.p2f",
+    "offset": 238328832,
+    "size": 65024
+  },
+  {
+    "id": 212,
+    "path": "clear/de/clear.p2f",
+    "offset": 238412288,
+    "size": 7680
+  },
+  {
+    "id": 213,
+    "path": "clear/de/clear_obj.p2f",
+    "offset": 238419968,
+    "size": 1536
+  },
+  {
+    "id": 214,
+    "path": "clear/en/clear.p2f",
+    "offset": 238393856,
+    "size": 7680
+  },
+  {
+    "id": 215,
+    "path": "clear/en/clear_obj.p2f",
+    "offset": 238401536,
+    "size": 1536
+  },
+  {
+    "id": 216,
+    "path": "clear/es/clear.p2f",
+    "offset": 238430720,
+    "size": 7680
+  },
+  {
+    "id": 217,
+    "path": "clear/es/clear_obj.p2f",
+    "offset": 238438400,
+    "size": 1536
+  },
+  {
+    "id": 218,
+    "path": "clear/fr/clear.p2f",
+    "offset": 238403072,
+    "size": 7680
+  },
+  {
+    "id": 219,
+    "path": "clear/fr/clear_obj.p2f",
+    "offset": 238410752,
+    "size": 1536
+  },
+  {
+    "id": 220,
+    "path": "clear/it/clear.p2f",
+    "offset": 238421504,
+    "size": 7680
+  },
+  {
+    "id": 221,
+    "path": "clear/it/clear_obj.p2f",
+    "offset": 238429184,
+    "size": 1536
+  },
+  {
+    "id": 222,
+    "path": "cm/AR",
+    "offset": 212865024,
+    "size": 476
+  },
+  {
+    "id": 223,
+    "path": "cm/AS",
+    "offset": 212865536,
+    "size": 248
+  },
+  {
+    "id": 224,
+    "path": "cm/BZ",
+    "offset": 212866048,
+    "size": 504
+  },
+  {
+    "id": 225,
+    "path": "cm/DB",
+    "offset": 212866560,
+    "size": 172
+  },
+  {
+    "id": 226,
+    "path": "cm/DD",
+    "offset": 212867072,
+    "size": 504
+  },
+  {
+    "id": 227,
+    "path": "cm/DT",
+    "offset": 212867584,
+    "size": 324
+  },
+  {
+    "id": 228,
+    "path": "cm/EB",
+    "offset": 212868096,
+    "size": 276
+  },
+  {
+    "id": 229,
+    "path": "cm/Ho",
+    "offset": 212868608,
+    "size": 248
+  },
+  {
+    "id": 230,
+    "path": "cm/MF",
+    "offset": 212869120,
+    "size": 172
+  },
+  {
+    "id": 231,
+    "path": "cm/MR",
+    "offset": 212869632,
+    "size": 428
+  },
+  {
+    "id": 232,
+    "path": "cm/QC",
+    "offset": 212870144,
+    "size": 248
+  },
+  {
+    "id": 233,
+    "path": "cm/RB",
+    "offset": 212870656,
+    "size": 172
+  },
+  {
+    "id": 234,
+    "path": "cm/SR",
+    "offset": 212871168,
+    "size": 428
+  },
+  {
+    "id": 235,
+    "path": "cm/TC",
+    "offset": 212871680,
+    "size": 796
+  },
+  {
+    "id": 236,
+    "path": "cnt/cnt.bgui.z",
+    "offset": 230191616,
+    "size": 600
+  },
+  {
+    "id": 237,
+    "path": "cnt/cnt.pbg.z",
+    "offset": 230192640,
+    "size": 1108
+  },
+  {
+    "id": 238,
+    "path": "cnt/con_de.s.z",
+    "offset": 230194176,
+    "size": 1252
+  },
+  {
+    "id": 239,
+    "path": "cnt/con_en.s.z",
+    "offset": 230195712,
+    "size": 1314
+  },
+  {
+    "id": 240,
+    "path": "cnt/con_es.s.z",
+    "offset": 230197248,
+    "size": 977
+  },
+  {
+    "id": 241,
+    "path": "cnt/con_fr.s.z",
+    "offset": 230198272,
+    "size": 1261
+  },
+  {
+    "id": 242,
+    "path": "cnt/con_it.s.z",
+    "offset": 230199808,
+    "size": 1037
+  },
+  {
+    "id": 243,
+    "path": "cnt/con_ja.s.z",
+    "offset": 230201344,
+    "size": 754
+  },
+  {
+    "id": 244,
+    "path": "cnt/soanm.p.z",
+    "offset": 230202368,
+    "size": 42104
+  },
+  {
+    "id": 245,
+    "path": "db/db.p2",
+    "offset": 227737600,
+    "size": 30208
+  },
+  {
+    "id": 246,
+    "path": "db/de.p2",
+    "offset": 227767808,
+    "size": 37888
+  },
+  {
+    "id": 247,
+    "path": "db/en.p2",
+    "offset": 227805696,
+    "size": 37888
+  },
+  {
+    "id": 248,
+    "path": "db/es.p2",
+    "offset": 227843584,
+    "size": 38912
+  },
+  {
+    "id": 249,
+    "path": "db/fr.p2",
+    "offset": 227882496,
+    "size": 37376
+  },
+  {
+    "id": 250,
+    "path": "db/it.p2",
+    "offset": 227919872,
+    "size": 37888
+  },
+  {
+    "id": 251,
+    "path": "db/ja.p2",
+    "offset": 227957760,
+    "size": 31232
+  },
+  {
+    "id": 252,
+    "path": "en/aw02_col.z",
+    "offset": 212877312,
+    "size": 6453
+  },
+  {
+    "id": 253,
+    "path": "en/coll.z",
+    "offset": 212883968,
+    "size": 4017
+  },
+  {
+    "id": 254,
+    "path": "en/DEBUG_SPHERE.z",
+    "offset": 212872704,
+    "size": 1308
+  },
+  {
+    "id": 255,
+    "path": "en/Grid.pak.z",
+    "offset": 212874240,
+    "size": 1290
+  },
+  {
+    "id": 256,
+    "path": "en/map.z",
+    "offset": 212888064,
+    "size": 49693
+  },
+  {
+    "id": 257,
+    "path": "en/Sphere.pak.z",
+    "offset": 212875776,
+    "size": 1212
+  },
+  {
+    "id": 258,
+    "path": "en/am/0100.ap2",
+    "offset": 223089152,
+    "size": 231936
+  },
+  {
+    "id": 259,
+    "path": "en/am/0101.ap2",
+    "offset": 223321088,
+    "size": 73728
+  },
+  {
+    "id": 260,
+    "path": "en/am/0102.ap2",
+    "offset": 223394816,
+    "size": 29184
+  },
+  {
+    "id": 261,
+    "path": "en/am/6100.ap2",
+    "offset": 223424000,
+    "size": 244736
+  },
+  {
+    "id": 262,
+    "path": "en/am/6600.ap2",
+    "offset": 223668736,
+    "size": 244736
+  },
+  {
+    "id": 263,
+    "path": "en/am/6700.ap2",
+    "offset": 223913472,
+    "size": 244736
+  },
+  {
+    "id": 264,
+    "path": "en/am/6800.ap2",
+    "offset": 224158208,
+    "size": 244736
+  },
+  {
+    "id": 265,
+    "path": "en/ch/ch.p2f",
+    "offset": 212938240,
+    "size": 8637952
+  },
+  {
+    "id": 266,
+    "path": "en/ef/ef.p2f",
+    "offset": 221576192,
+    "size": 1214976
+  },
+  {
+    "id": 267,
+    "path": "en/pa/BL.bin",
+    "offset": 222791168,
+    "size": 1256
+  },
+  {
+    "id": 268,
+    "path": "en/pa/DD.p2f",
+    "offset": 222792704,
+    "size": 176128
+  },
+  {
+    "id": 269,
+    "path": "en/pa/DE.p2f",
+    "offset": 222968832,
+    "size": 5632
+  },
+  {
+    "id": 270,
+    "path": "en/pa/DP.p2f",
+    "offset": 222974464,
+    "size": 61440
+  },
+  {
+    "id": 271,
+    "path": "en/pa/EP.bin",
+    "offset": 223035904,
+    "size": 45591
+  },
+  {
+    "id": 272,
+    "path": "en/pa/UP.bin",
+    "offset": 223081984,
+    "size": 46
+  },
+  {
+    "id": 273,
+    "path": "en/pt/0000.p2",
+    "offset": 223082496,
+    "size": 6656
+  },
+  {
+    "id": 274,
+    "path": "ET/Grid.pak.z",
+    "offset": 230281216,
+    "size": 1290
+  },
+  {
+    "id": 275,
+    "path": "ev/dummy.z",
+    "offset": 47552000,
+    "size": 775
+  },
+  {
+    "id": 276,
+    "path": "ev/ecam.p2",
+    "offset": 47553024,
+    "size": 408576
+  },
+  {
+    "id": 277,
+    "path": "ev/EV_W01.p2",
+    "offset": 47961600,
+    "size": 159232
+  },
+  {
+    "id": 278,
+    "path": "ev/EV_W02.p2",
+    "offset": 48120832,
+    "size": 129024
+  },
+  {
+    "id": 279,
+    "path": "ev/EV_W03.p2",
+    "offset": 48249856,
+    "size": 139776
+  },
+  {
+    "id": 280,
+    "path": "ev/EV_W04.p2",
+    "offset": 48389632,
+    "size": 124416
+  },
+  {
+    "id": 281,
+    "path": "ev/EV_W05.p2",
+    "offset": 48514048,
+    "size": 125440
+  },
+  {
+    "id": 282,
+    "path": "ev/EV_W06.p2",
+    "offset": 48639488,
+    "size": 121856
+  },
+  {
+    "id": 283,
+    "path": "ev/EV_W07.p2",
+    "offset": 48761344,
+    "size": 114176
+  },
+  {
+    "id": 284,
+    "path": "ev/EV_W08.p2",
+    "offset": 48875520,
+    "size": 165376
+  },
+  {
+    "id": 285,
+    "path": "ev/EV_W09.p2",
+    "offset": 49040896,
+    "size": 61440
+  },
+  {
+    "id": 286,
+    "path": "ev/2D/bg.p2",
+    "offset": 56207360,
+    "size": 3387392
+  },
+  {
+    "id": 287,
+    "path": "ev/2D/chtex.p2",
+    "offset": 59594752,
+    "size": 2594304
+  },
+  {
+    "id": 288,
+    "path": "ev/2D/EV_W01.p2",
+    "offset": 62546432,
+    "size": 109568
+  },
+  {
+    "id": 289,
+    "path": "ev/2D/EV_W02.p2",
+    "offset": 62656000,
+    "size": 113152
+  },
+  {
+    "id": 290,
+    "path": "ev/2D/EV_W03.p2",
+    "offset": 62769152,
+    "size": 178176
+  },
+  {
+    "id": 291,
+    "path": "ev/2D/EV_W04.p2",
+    "offset": 62947328,
+    "size": 365568
+  },
+  {
+    "id": 292,
+    "path": "ev/2D/EV_W05.p2",
+    "offset": 63312896,
+    "size": 199168
+  },
+  {
+    "id": 293,
+    "path": "ev/2D/EV_W06.p2",
+    "offset": 63512064,
+    "size": 151552
+  },
+  {
+    "id": 294,
+    "path": "ev/2D/EV_W07.p2",
+    "offset": 63663616,
+    "size": 237056
+  },
+  {
+    "id": 295,
+    "path": "ev/2D/EV_W08.p2",
+    "offset": 63900672,
+    "size": 420864
+  },
+  {
+    "id": 296,
+    "path": "ev/2D/obj.p2",
+    "offset": 62189056,
+    "size": 357376
+  },
+  {
+    "id": 297,
+    "path": "ev/ch/01.z",
+    "offset": 49102336,
+    "size": 99011
+  },
+  {
+    "id": 298,
+    "path": "ev/ch/02.z",
+    "offset": 49201664,
+    "size": 121905
+  },
+  {
+    "id": 299,
+    "path": "ev/ch/06.z",
+    "offset": 49324032,
+    "size": 78135
+  },
+  {
+    "id": 300,
+    "path": "ev/ch/07.z",
+    "offset": 49402368,
+    "size": 54848
+  },
+  {
+    "id": 301,
+    "path": "ev/ch/08.z",
+    "offset": 49457664,
+    "size": 110870
+  },
+  {
+    "id": 302,
+    "path": "ev/ch/0A.z",
+    "offset": 49568768,
+    "size": 77966
+  },
+  {
+    "id": 303,
+    "path": "ev/ch/0B.z",
+    "offset": 49647104,
+    "size": 103616
+  },
+  {
+    "id": 304,
+    "path": "ev/ch/0C.z",
+    "offset": 49751040,
+    "size": 29724
+  },
+  {
+    "id": 305,
+    "path": "ev/ch/0D.z",
+    "offset": 49781248,
+    "size": 9316
+  },
+  {
+    "id": 306,
+    "path": "ev/ch/0E.z",
+    "offset": 49790976,
+    "size": 2665
+  },
+  {
+    "id": 307,
+    "path": "ev/ch/0F.z",
+    "offset": 49794048,
+    "size": 30385
+  },
+  {
+    "id": 308,
+    "path": "ev/ch/10.z",
+    "offset": 49824768,
+    "size": 17021
+  },
+  {
+    "id": 309,
+    "path": "ev/ch/11.z",
+    "offset": 49842176,
+    "size": 11299
+  },
+  {
+    "id": 310,
+    "path": "ev/ch/12.z",
+    "offset": 49853952,
+    "size": 25584
+  },
+  {
+    "id": 311,
+    "path": "ev/ch/13.z",
+    "offset": 49879552,
+    "size": 144006
+  },
+  {
+    "id": 312,
+    "path": "ev/ch/14.z",
+    "offset": 50023936,
+    "size": 91707
+  },
+  {
+    "id": 313,
+    "path": "ev/ch/15.z",
+    "offset": 50116096,
+    "size": 145587
+  },
+  {
+    "id": 314,
+    "path": "ev/ch/16.z",
+    "offset": 50262016,
+    "size": 11353
+  },
+  {
+    "id": 315,
+    "path": "ev/ch/17.z",
+    "offset": 50273792,
+    "size": 80853
+  },
+  {
+    "id": 316,
+    "path": "ev/ch/18.z",
+    "offset": 50354688,
+    "size": 78598
+  },
+  {
+    "id": 317,
+    "path": "ev/ch/19.z",
+    "offset": 50433536,
+    "size": 52327
+  },
+  {
+    "id": 318,
+    "path": "ev/ch/1A.z",
+    "offset": 50486272,
+    "size": 52564
+  },
+  {
+    "id": 319,
+    "path": "ev/ch/1B.z",
+    "offset": 50539008,
+    "size": 98302
+  },
+  {
+    "id": 320,
+    "path": "ev/ch/1D.z",
+    "offset": 50637312,
+    "size": 170018
+  },
+  {
+    "id": 321,
+    "path": "ev/ch/1E.z",
+    "offset": 50807808,
+    "size": 6690
+  },
+  {
+    "id": 322,
+    "path": "ev/ch/1F.z",
+    "offset": 50814976,
+    "size": 2831
+  },
+  {
+    "id": 323,
+    "path": "ev/ch/20.z",
+    "offset": 50818048,
+    "size": 2933
+  },
+  {
+    "id": 324,
+    "path": "ev/ch/21.z",
+    "offset": 50821120,
+    "size": 121542
+  },
+  {
+    "id": 325,
+    "path": "ev/ch/22.z",
+    "offset": 50942976,
+    "size": 93623
+  },
+  {
+    "id": 326,
+    "path": "ev/ch/23.z",
+    "offset": 51036672,
+    "size": 162339
+  },
+  {
+    "id": 327,
+    "path": "ev/ch/24.z",
+    "offset": 51199488,
+    "size": 85814
+  },
+  {
+    "id": 328,
+    "path": "ev/ch/25.z",
+    "offset": 51285504,
+    "size": 8875
+  },
+  {
+    "id": 329,
+    "path": "ev/ch/26.z",
+    "offset": 51294720,
+    "size": 6285
+  },
+  {
+    "id": 330,
+    "path": "ev/ch/27.z",
+    "offset": 51301376,
+    "size": 41752
+  },
+  {
+    "id": 331,
+    "path": "ev/ch/28.z",
+    "offset": 51343360,
+    "size": 2509
+  },
+  {
+    "id": 332,
+    "path": "ev/ch/29.z",
+    "offset": 51345920,
+    "size": 21447
+  },
+  {
+    "id": 333,
+    "path": "ev/ch/2A.z",
+    "offset": 51367424,
+    "size": 34563
+  },
+  {
+    "id": 334,
+    "path": "ev/ch/2B.z",
+    "offset": 51402240,
+    "size": 15275
+  },
+  {
+    "id": 335,
+    "path": "ev/ch/2C.z",
+    "offset": 51417600,
+    "size": 13476
+  },
+  {
+    "id": 336,
+    "path": "ev/ch/2D.z",
+    "offset": 51431424,
+    "size": 658
+  },
+  {
+    "id": 337,
+    "path": "ev/ch/2E.z",
+    "offset": 51432448,
+    "size": 67363
+  },
+  {
+    "id": 338,
+    "path": "ev/ch/2F.z",
+    "offset": 51500032,
+    "size": 116407
+  },
+  {
+    "id": 339,
+    "path": "ev/ch/30.z",
+    "offset": 51616768,
+    "size": 111778
+  },
+  {
+    "id": 340,
+    "path": "ev/mo/d_si_1.p2",
+    "offset": 53083136,
+    "size": 424960
+  },
+  {
+    "id": 341,
+    "path": "ev/mo/d_si_2.p2",
+    "offset": 53508096,
+    "size": 110080
+  },
+  {
+    "id": 342,
+    "path": "ev/mo/d_si_3.p2",
+    "offset": 53618176,
+    "size": 25088
+  },
+  {
+    "id": 343,
+    "path": "ev/mo/do.p2",
+    "offset": 53643264,
+    "size": 11264
+  },
+  {
+    "id": 344,
+    "path": "ev/mo/n_d_si.p2",
+    "offset": 53654528,
+    "size": 431104
+  },
+  {
+    "id": 345,
+    "path": "ev/mo/so.p2",
+    "offset": 54085632,
+    "size": 1068032
+  },
+  {
+    "id": 346,
+    "path": "ev/mo/so_we.p2",
+    "offset": 55153664,
+    "size": 52736
+  },
+  {
+    "id": 347,
+    "path": "ev/mo/trm_0.p2",
+    "offset": 55206400,
+    "size": 567296
+  },
+  {
+    "id": 348,
+    "path": "ev/mo/trm_1.p2",
+    "offset": 55773696,
+    "size": 433664
+  },
+  {
+    "id": 349,
+    "path": "ev/ob/00.z",
+    "offset": 51728896,
+    "size": 2071
+  },
+  {
+    "id": 350,
+    "path": "ev/ob/01.z",
+    "offset": 51731456,
+    "size": 1509
+  },
+  {
+    "id": 351,
+    "path": "ev/ob/02.z",
+    "offset": 51732992,
+    "size": 1226
+  },
+  {
+    "id": 352,
+    "path": "ev/ob/03.z",
+    "offset": 51734528,
+    "size": 1744
+  },
+  {
+    "id": 353,
+    "path": "ev/ob/04.z",
+    "offset": 51736576,
+    "size": 5961
+  },
+  {
+    "id": 354,
+    "path": "ev/ob/05.z",
+    "offset": 51742720,
+    "size": 7074
+  },
+  {
+    "id": 355,
+    "path": "ev/ob/06.z",
+    "offset": 51749888,
+    "size": 2908
+  },
+  {
+    "id": 356,
+    "path": "ev/ob/07.z",
+    "offset": 51752960,
+    "size": 5092
+  },
+  {
+    "id": 357,
+    "path": "ev/ob/08.z",
+    "offset": 51758080,
+    "size": 3469
+  },
+  {
+    "id": 358,
+    "path": "ev/ob/09.z",
+    "offset": 51761664,
+    "size": 7954
+  },
+  {
+    "id": 359,
+    "path": "ev/ob/0A.z",
+    "offset": 51769856,
+    "size": 3862
+  },
+  {
+    "id": 360,
+    "path": "ev/ob/0B.z",
+    "offset": 51773952,
+    "size": 27647
+  },
+  {
+    "id": 361,
+    "path": "ev/ob/0C.z",
+    "offset": 51801600,
+    "size": 9702
+  },
+  {
+    "id": 362,
+    "path": "ev/ob/0D.z",
+    "offset": 51811328,
+    "size": 9887
+  },
+  {
+    "id": 363,
+    "path": "ev/ob/0E_de.z",
+    "offset": 51821568,
+    "size": 1300
+  },
+  {
+    "id": 364,
+    "path": "ev/ob/0E_en.z",
+    "offset": 51823104,
+    "size": 371
+  },
+  {
+    "id": 365,
+    "path": "ev/ob/0E_es.z",
+    "offset": 51823616,
+    "size": 1110
+  },
+  {
+    "id": 366,
+    "path": "ev/ob/0E_fr.z",
+    "offset": 51825152,
+    "size": 977
+  },
+  {
+    "id": 367,
+    "path": "ev/ob/0E_it.z",
+    "offset": 51826176,
+    "size": 1087
+  },
+  {
+    "id": 368,
+    "path": "ev/ob/0E_ja.z",
+    "offset": 51827712,
+    "size": 1228
+  },
+  {
+    "id": 369,
+    "path": "ev/ob/0F.z",
+    "offset": 51829248,
+    "size": 2788
+  },
+  {
+    "id": 370,
+    "path": "ev/ob/10.z",
+    "offset": 51832320,
+    "size": 8302
+  },
+  {
+    "id": 371,
+    "path": "ev/ob/11.z",
+    "offset": 51841024,
+    "size": 354
+  },
+  {
+    "id": 372,
+    "path": "ev/ob/12.z",
+    "offset": 51841536,
+    "size": 4116
+  },
+  {
+    "id": 373,
+    "path": "ev/ob/13.z",
+    "offset": 51846144,
+    "size": 1516
+  },
+  {
+    "id": 374,
+    "path": "ev/ob/14.z",
+    "offset": 51847680,
+    "size": 1540
+  },
+  {
+    "id": 375,
+    "path": "ev/ob/15.z",
+    "offset": 51849728,
+    "size": 1500
+  },
+  {
+    "id": 376,
+    "path": "ev/ob/16.z",
+    "offset": 51851264,
+    "size": 1480
+  },
+  {
+    "id": 377,
+    "path": "ev/ob/17.z",
+    "offset": 51852800,
+    "size": 1541
+  },
+  {
+    "id": 378,
+    "path": "ev/ob/18.z",
+    "offset": 51854848,
+    "size": 1513
+  },
+  {
+    "id": 379,
+    "path": "ev/ob/19.z",
+    "offset": 51856384,
+    "size": 4009
+  },
+  {
+    "id": 380,
+    "path": "ev/ob/1A.z",
+    "offset": 51860480,
+    "size": 7117
+  },
+  {
+    "id": 381,
+    "path": "ev/ob/1B.z",
+    "offset": 51867648,
+    "size": 4460
+  },
+  {
+    "id": 382,
+    "path": "ev/ob/1C.z",
+    "offset": 51872256,
+    "size": 4075
+  },
+  {
+    "id": 383,
+    "path": "ev/ob/1D.z",
+    "offset": 51876352,
+    "size": 3945
+  },
+  {
+    "id": 384,
+    "path": "ev/ob/1E.z",
+    "offset": 51880448,
+    "size": 1109
+  },
+  {
+    "id": 385,
+    "path": "ev/ob/1F.z",
+    "offset": 51881984,
+    "size": 1571
+  },
+  {
+    "id": 386,
+    "path": "ev/ob/20.z",
+    "offset": 51884032,
+    "size": 368
+  },
+  {
+    "id": 387,
+    "path": "ev/ob/21.z",
+    "offset": 51884544,
+    "size": 7659
+  },
+  {
+    "id": 388,
+    "path": "ev/ob/22.z",
+    "offset": 51892224,
+    "size": 3146
+  },
+  {
+    "id": 389,
+    "path": "ev/ob/23.z",
+    "offset": 51895808,
+    "size": 3457
+  },
+  {
+    "id": 390,
+    "path": "ev/ob/24.z",
+    "offset": 51899392,
+    "size": 18547
+  },
+  {
+    "id": 391,
+    "path": "ev/ob/25.z",
+    "offset": 51918336,
+    "size": 9791
+  },
+  {
+    "id": 392,
+    "path": "ev/ob/26.z",
+    "offset": 51928576,
+    "size": 3766
+  },
+  {
+    "id": 393,
+    "path": "ev/ob/27.z",
+    "offset": 51932672,
+    "size": 22587
+  },
+  {
+    "id": 394,
+    "path": "ev/ob/28_de.z",
+    "offset": 51955712,
+    "size": 1086
+  },
+  {
+    "id": 395,
+    "path": "ev/ob/28_en.z",
+    "offset": 51957248,
+    "size": 371
+  },
+  {
+    "id": 396,
+    "path": "ev/ob/28_es.z",
+    "offset": 51957760,
+    "size": 1045
+  },
+  {
+    "id": 397,
+    "path": "ev/ob/28_fr.z",
+    "offset": 51959296,
+    "size": 1077
+  },
+  {
+    "id": 398,
+    "path": "ev/ob/28_it.z",
+    "offset": 51960832,
+    "size": 1181
+  },
+  {
+    "id": 399,
+    "path": "ev/ob/28_ja.z",
+    "offset": 51962368,
+    "size": 1116
+  },
+  {
+    "id": 400,
+    "path": "ev/ob/29.z",
+    "offset": 51963904,
+    "size": 23030
+  },
+  {
+    "id": 401,
+    "path": "ev/ob/2A.z",
+    "offset": 51986944,
+    "size": 18826
+  },
+  {
+    "id": 402,
+    "path": "ev/ob/2B.z",
+    "offset": 52005888,
+    "size": 12299
+  },
+  {
+    "id": 403,
+    "path": "ev/ob/2C.z",
+    "offset": 52018688,
+    "size": 6619
+  },
+  {
+    "id": 404,
+    "path": "ev/ob/2D.z",
+    "offset": 52025344,
+    "size": 18270
+  },
+  {
+    "id": 405,
+    "path": "ev/ob/2E.z",
+    "offset": 52043776,
+    "size": 16288
+  },
+  {
+    "id": 406,
+    "path": "ev/ob/2F.z",
+    "offset": 52060160,
+    "size": 13235
+  },
+  {
+    "id": 407,
+    "path": "ev/ob/30_de.z",
+    "offset": 52073472,
+    "size": 957
+  },
+  {
+    "id": 408,
+    "path": "ev/ob/30_en.z",
+    "offset": 52074496,
+    "size": 371
+  },
+  {
+    "id": 409,
+    "path": "ev/ob/30_es.z",
+    "offset": 52075008,
+    "size": 1384
+  },
+  {
+    "id": 410,
+    "path": "ev/ob/30_fr.z",
+    "offset": 52076544,
+    "size": 1202
+  },
+  {
+    "id": 411,
+    "path": "ev/ob/30_it.z",
+    "offset": 52078080,
+    "size": 1326
+  },
+  {
+    "id": 412,
+    "path": "ev/ob/30_ja.z",
+    "offset": 52079616,
+    "size": 954
+  },
+  {
+    "id": 413,
+    "path": "ev/ob/31.z",
+    "offset": 52080640,
+    "size": 5877
+  },
+  {
+    "id": 414,
+    "path": "ev/ob/32.z",
+    "offset": 52086784,
+    "size": 3471
+  },
+  {
+    "id": 415,
+    "path": "ev/ob/33.z",
+    "offset": 52090368,
+    "size": 1468
+  },
+  {
+    "id": 416,
+    "path": "ev/ob/34.z",
+    "offset": 52091904,
+    "size": 18595
+  },
+  {
+    "id": 417,
+    "path": "ev/ob/35_de.z",
+    "offset": 52110848,
+    "size": 1168
+  },
+  {
+    "id": 418,
+    "path": "ev/ob/35_en.z",
+    "offset": 52112384,
+    "size": 370
+  },
+  {
+    "id": 419,
+    "path": "ev/ob/35_es.z",
+    "offset": 52112896,
+    "size": 1078
+  },
+  {
+    "id": 420,
+    "path": "ev/ob/35_fr.z",
+    "offset": 52114432,
+    "size": 1216
+  },
+  {
+    "id": 421,
+    "path": "ev/ob/35_it.z",
+    "offset": 52115968,
+    "size": 1341
+  },
+  {
+    "id": 422,
+    "path": "ev/ob/35_ja.z",
+    "offset": 52117504,
+    "size": 1329
+  },
+  {
+    "id": 423,
+    "path": "ev/ob/36.z",
+    "offset": 52119040,
+    "size": 27400
+  },
+  {
+    "id": 424,
+    "path": "ev/ob/37_de.z",
+    "offset": 52146688,
+    "size": 851
+  },
+  {
+    "id": 425,
+    "path": "ev/ob/37_en.z",
+    "offset": 52147712,
+    "size": 368
+  },
+  {
+    "id": 426,
+    "path": "ev/ob/37_es.z",
+    "offset": 52148224,
+    "size": 883
+  },
+  {
+    "id": 427,
+    "path": "ev/ob/37_fr.z",
+    "offset": 52149248,
+    "size": 829
+  },
+  {
+    "id": 428,
+    "path": "ev/ob/37_it.z",
+    "offset": 52150272,
+    "size": 857
+  },
+  {
+    "id": 429,
+    "path": "ev/ob/37_ja.z",
+    "offset": 52151296,
+    "size": 816
+  },
+  {
+    "id": 430,
+    "path": "ev/ob/38.z",
+    "offset": 52152320,
+    "size": 42727
+  },
+  {
+    "id": 431,
+    "path": "ev/ob/39_de.z",
+    "offset": 52195328,
+    "size": 988
+  },
+  {
+    "id": 432,
+    "path": "ev/ob/39_en.z",
+    "offset": 52196352,
+    "size": 370
+  },
+  {
+    "id": 433,
+    "path": "ev/ob/39_es.z",
+    "offset": 52196864,
+    "size": 1091
+  },
+  {
+    "id": 434,
+    "path": "ev/ob/39_fr.z",
+    "offset": 52198400,
+    "size": 1075
+  },
+  {
+    "id": 435,
+    "path": "ev/ob/39_it.z",
+    "offset": 52199936,
+    "size": 1177
+  },
+  {
+    "id": 436,
+    "path": "ev/ob/39_ja.z",
+    "offset": 52201472,
+    "size": 1180
+  },
+  {
+    "id": 437,
+    "path": "ev/ob/3A.z",
+    "offset": 52203008,
+    "size": 35066
+  },
+  {
+    "id": 438,
+    "path": "ev/ob/3B_de.z",
+    "offset": 52238336,
+    "size": 1215
+  },
+  {
+    "id": 439,
+    "path": "ev/ob/3B_en.z",
+    "offset": 52239872,
+    "size": 371
+  },
+  {
+    "id": 440,
+    "path": "ev/ob/3B_es.z",
+    "offset": 52240384,
+    "size": 1217
+  },
+  {
+    "id": 441,
+    "path": "ev/ob/3B_fr.z",
+    "offset": 52241920,
+    "size": 1041
+  },
+  {
+    "id": 442,
+    "path": "ev/ob/3B_it.z",
+    "offset": 52243456,
+    "size": 1193
+  },
+  {
+    "id": 443,
+    "path": "ev/ob/3B_ja.z",
+    "offset": 52244992,
+    "size": 847
+  },
+  {
+    "id": 444,
+    "path": "ev/ob/3C.z",
+    "offset": 52246016,
+    "size": 17024
+  },
+  {
+    "id": 445,
+    "path": "ev/ob/3D.z",
+    "offset": 52263424,
+    "size": 680
+  },
+  {
+    "id": 446,
+    "path": "ev/ob/3E.z",
+    "offset": 52264448,
+    "size": 668
+  },
+  {
+    "id": 447,
+    "path": "ev/ob/3F.z",
+    "offset": 52265472,
+    "size": 6115
+  },
+  {
+    "id": 448,
+    "path": "ev/ob/40.z",
+    "offset": 52271616,
+    "size": 12100
+  },
+  {
+    "id": 449,
+    "path": "ev/ob/41.z",
+    "offset": 52283904,
+    "size": 388
+  },
+  {
+    "id": 450,
+    "path": "ev/ob/42.z",
+    "offset": 52284416,
+    "size": 20186
+  },
+  {
+    "id": 451,
+    "path": "ev/ob/43.z",
+    "offset": 52304896,
+    "size": 15432
+  },
+  {
+    "id": 452,
+    "path": "ev/ob/44.z",
+    "offset": 52320768,
+    "size": 21935
+  },
+  {
+    "id": 453,
+    "path": "ev/ob/45.z",
+    "offset": 52342784,
+    "size": 10876
+  },
+  {
+    "id": 454,
+    "path": "ev/ob/46.z",
+    "offset": 52354048,
+    "size": 8354
+  },
+  {
+    "id": 455,
+    "path": "ev/ob/47.z",
+    "offset": 52362752,
+    "size": 5951
+  },
+  {
+    "id": 456,
+    "path": "ev/ob/48.z",
+    "offset": 52368896,
+    "size": 55167
+  },
+  {
+    "id": 457,
+    "path": "ev/ob/49.z",
+    "offset": 52424192,
+    "size": 4884
+  },
+  {
+    "id": 458,
+    "path": "ev/ob/4A.z",
+    "offset": 52429312,
+    "size": 6407
+  },
+  {
+    "id": 459,
+    "path": "ev/ob/4B.z",
+    "offset": 52435968,
+    "size": 24677
+  },
+  {
+    "id": 460,
+    "path": "ev/ob/4D.z",
+    "offset": 52461056,
+    "size": 16714
+  },
+  {
+    "id": 461,
+    "path": "ev/ob/4E.z",
+    "offset": 52477952,
+    "size": 31523
+  },
+  {
+    "id": 462,
+    "path": "ev/ob/4F.z",
+    "offset": 52509696,
+    "size": 11691
+  },
+  {
+    "id": 463,
+    "path": "ev/ob/50.z",
+    "offset": 52521472,
+    "size": 23692
+  },
+  {
+    "id": 464,
+    "path": "ev/ob/54.z",
+    "offset": 52545536,
+    "size": 244162
+  },
+  {
+    "id": 465,
+    "path": "ev/ob/56.z",
+    "offset": 52789760,
+    "size": 26061
+  },
+  {
+    "id": 466,
+    "path": "ev/ob/57.z",
+    "offset": 52815872,
+    "size": 19818
+  },
+  {
+    "id": 467,
+    "path": "ev/ob/58.z",
+    "offset": 52835840,
+    "size": 8271
+  },
+  {
+    "id": 468,
+    "path": "ev/ob/59.z",
+    "offset": 52844544,
+    "size": 4477
+  },
+  {
+    "id": 469,
+    "path": "ev/ob/5A.z",
+    "offset": 52849152,
+    "size": 9859
+  },
+  {
+    "id": 470,
+    "path": "ev/ob/5B.z",
+    "offset": 52859392,
+    "size": 9252
+  },
+  {
+    "id": 471,
+    "path": "ev/ob/5E.z",
+    "offset": 52869120,
+    "size": 14819
+  },
+  {
+    "id": 472,
+    "path": "ev/ob/5F.z",
+    "offset": 52883968,
+    "size": 7285
+  },
+  {
+    "id": 473,
+    "path": "ev/ob/60.z",
+    "offset": 52891648,
+    "size": 9647
+  },
+  {
+    "id": 474,
+    "path": "ev/ob/63.z",
+    "offset": 52901376,
+    "size": 16079
+  },
+  {
+    "id": 475,
+    "path": "ev/ob/64.z",
+    "offset": 52917760,
+    "size": 12500
+  },
+  {
+    "id": 476,
+    "path": "ev/ob/65.z",
+    "offset": 52930560,
+    "size": 14701
+  },
+  {
+    "id": 477,
+    "path": "ev/ob/66.z",
+    "offset": 52945408,
+    "size": 7174
+  },
+  {
+    "id": 478,
+    "path": "ev/ob/67.z",
+    "offset": 52953088,
+    "size": 25727
+  },
+  {
+    "id": 479,
+    "path": "ev/ob/68.z",
+    "offset": 52979200,
+    "size": 9049
+  },
+  {
+    "id": 480,
+    "path": "ev/ob/69.z",
+    "offset": 52988416,
+    "size": 17578
+  },
+  {
+    "id": 481,
+    "path": "ev/ob/6A.z",
+    "offset": 53006336,
+    "size": 4610
+  },
+  {
+    "id": 482,
+    "path": "ev/ob/6B.z",
+    "offset": 53011456,
+    "size": 11988
+  },
+  {
+    "id": 483,
+    "path": "ev/ob/6C.z",
+    "offset": 53023744,
+    "size": 6266
+  },
+  {
+    "id": 484,
+    "path": "ev/ob/6D.z",
+    "offset": 53030400,
+    "size": 14801
+  },
+  {
+    "id": 485,
+    "path": "ev/ob/6E.z",
+    "offset": 53045248,
+    "size": 14149
+  },
+  {
+    "id": 486,
+    "path": "ev/ob/6F.z",
+    "offset": 53059584,
+    "size": 7165
+  },
+  {
+    "id": 487,
+    "path": "ev/ob/70.z",
+    "offset": 53066752,
+    "size": 4265
+  },
+  {
+    "id": 488,
+    "path": "ev/ob/71.z",
+    "offset": 53071360,
+    "size": 7934
+  },
+  {
+    "id": 489,
+    "path": "ev/ob/72.z",
+    "offset": 53079552,
+    "size": 2973
+  },
+  {
+    "id": 490,
+    "path": "ev/ob/73.z",
+    "offset": 53082624,
+    "size": 403
+  },
+  {
+    "id": 491,
+    "path": "FaceTest/kao.pbg.z",
+    "offset": 230250496,
+    "size": 13687
+  },
+  {
+    "id": 492,
+    "path": "FaceTest/kao2.pbg.z",
+    "offset": 230264320,
+    "size": 8022
+  },
+  {
+    "id": 493,
+    "path": "FaceTest/kao3.pbg.z",
+    "offset": 230272512,
+    "size": 8392
+  },
+  {
+    "id": 494,
+    "path": "mi/mi/100",
+    "offset": 64321536,
+    "size": 28672
+  },
+  {
+    "id": 495,
+    "path": "mi/mi/101",
+    "offset": 64350208,
+    "size": 6144
+  },
+  {
+    "id": 496,
+    "path": "mi/mi/200",
+    "offset": 64356352,
+    "size": 51200
+  },
+  {
+    "id": 497,
+    "path": "mi/mi/201",
+    "offset": 64407552,
+    "size": 7680
+  },
+  {
+    "id": 498,
+    "path": "mi/mi/300",
+    "offset": 64415232,
+    "size": 81920
+  },
+  {
+    "id": 499,
+    "path": "mi/mi/301",
+    "offset": 64497152,
+    "size": 11264
+  },
+  {
+    "id": 500,
+    "path": "mi/mi/400",
+    "offset": 64508416,
+    "size": 117248
+  },
+  {
+    "id": 501,
+    "path": "mi/mi/401",
+    "offset": 64625664,
+    "size": 5120
+  },
+  {
+    "id": 502,
+    "path": "mi/mi/500",
+    "offset": 64630784,
+    "size": 48640
+  },
+  {
+    "id": 503,
+    "path": "mi/mi/501",
+    "offset": 64679424,
+    "size": 12800
+  },
+  {
+    "id": 504,
+    "path": "mi/mi/600",
+    "offset": 64692224,
+    "size": 51200
+  },
+  {
+    "id": 505,
+    "path": "mi/mi/601",
+    "offset": 64743424,
+    "size": 9728
+  },
+  {
+    "id": 506,
+    "path": "mi/mi/700",
+    "offset": 64753152,
+    "size": 64000
+  },
+  {
+    "id": 507,
+    "path": "mi/mi/800",
+    "offset": 64817152,
+    "size": 51712
+  },
+  {
+    "id": 508,
+    "path": "mi/mi/899",
+    "offset": 64868864,
+    "size": 6656
+  },
+  {
+    "id": 509,
+    "path": "mi/mi/900",
+    "offset": 64875520,
+    "size": 133632
+  },
+  {
+    "id": 510,
+    "path": "mi/wd/W01",
+    "offset": 65009152,
+    "size": 473088
+  },
+  {
+    "id": 511,
+    "path": "mi/wd/W02",
+    "offset": 65482240,
+    "size": 952320
+  },
+  {
+    "id": 512,
+    "path": "mi/wd/W03",
+    "offset": 66434560,
+    "size": 985600
+  },
+  {
+    "id": 513,
+    "path": "mi/wd/W04",
+    "offset": 67420160,
+    "size": 2176000
+  },
+  {
+    "id": 514,
+    "path": "mi/wd/W05",
+    "offset": 69596160,
+    "size": 1732608
+  },
+  {
+    "id": 515,
+    "path": "mi/wd/W06",
+    "offset": 71328768,
+    "size": 1480192
+  },
+  {
+    "id": 516,
+    "path": "mi/wd/W07",
+    "offset": 72808960,
+    "size": 1261056
+  },
+  {
+    "id": 517,
+    "path": "mi/wd/W08",
+    "offset": 74070016,
+    "size": 523264
+  },
+  {
+    "id": 518,
+    "path": "mi/wd/W09",
+    "offset": 74593280,
+    "size": 1644544
+  },
+  {
+    "id": 519,
+    "path": "mi/wd/W10",
+    "offset": 76237824,
+    "size": 1536
+  },
+  {
+    "id": 520,
+    "path": "mi/wd/wdmdl",
+    "offset": 76239360,
+    "size": 4096
+  },
+  {
+    "id": 521,
+    "path": "mo/mo",
+    "offset": 76243456,
+    "size": 3353088
+  },
+  {
+    "id": 522,
+    "path": "mo/pz.z",
+    "offset": 79596544,
+    "size": 3610
+  },
+  {
+    "id": 523,
+    "path": "mo/sd.z",
+    "offset": 79600640,
+    "size": 526
+  },
+  {
+    "id": 524,
+    "path": "mv/MV.p2",
+    "offset": 79601664,
+    "size": 204288
+  },
+  {
+    "id": 525,
+    "path": "mv/OP.mods",
+    "offset": 79805952,
+    "size": 19822932
+  },
+  {
+    "id": 526,
+    "path": "mv/Secret.mods",
+    "offset": 99629056,
+    "size": 9343964
+  },
+  {
+    "id": 527,
+    "path": "mv/w1_ED.mods",
+    "offset": 108973056,
+    "size": 7073592
+  },
+  {
+    "id": 528,
+    "path": "mv/w1_OP.mods",
+    "offset": 116046848,
+    "size": 14726372
+  },
+  {
+    "id": 529,
+    "path": "mv/w2_ED.mods",
+    "offset": 130773504,
+    "size": 9410440
+  },
+  {
+    "id": 530,
+    "path": "mv/w2_OP.mods",
+    "offset": 140184064,
+    "size": 1825592
+  },
+  {
+    "id": 531,
+    "path": "mv/w3_ED.mods",
+    "offset": 142009856,
+    "size": 14666968
+  },
+  {
+    "id": 532,
+    "path": "mv/w4_ED.mods",
+    "offset": 156677120,
+    "size": 4773416
+  },
+  {
+    "id": 533,
+    "path": "mv/w5_ED.mods",
+    "offset": 161451008,
+    "size": 10718096
+  },
+  {
+    "id": 534,
+    "path": "mv/w6_ED.mods",
+    "offset": 172169216,
+    "size": 8852676
+  },
+  {
+    "id": 535,
+    "path": "mv/w7_ED.mods",
+    "offset": 181022208,
+    "size": 5331448
+  },
+  {
+    "id": 536,
+    "path": "mv/w8_ED1.mods",
+    "offset": 186353664,
+    "size": 12070588
+  },
+  {
+    "id": 537,
+    "path": "mv/w8_ED2.mods",
+    "offset": 198424576,
+    "size": 5517988
+  },
+  {
+    "id": 538,
+    "path": "mv/w8_ED3.mods",
+    "offset": 203942912,
+    "size": 2160240
+  },
+  {
+    "id": 539,
+    "path": "mv/w8_OP.mods",
+    "offset": 206103552,
+    "size": 6740340
+  },
+  {
+    "id": 540,
+    "path": "NPCTest/coll.z",
+    "offset": 230246400,
+    "size": 4017
+  },
+  {
+    "id": 541,
+    "path": "NPCTest/Grid.pak.z",
+    "offset": 230244864,
+    "size": 1290
+  },
+  {
+    "id": 542,
+    "path": "op/op.p2",
+    "offset": 44902912,
+    "size": 1873408
+  },
+  {
+    "id": 543,
+    "path": "op/scr.z",
+    "offset": 46776320,
+    "size": 988
+  },
+  {
+    "id": 544,
+    "path": "pause/etcicon.NSCR.z",
+    "offset": 224402944,
+    "size": 337
+  },
+  {
+    "id": 545,
+    "path": "pause/pausebg_de.pbg.z",
+    "offset": 224403456,
+    "size": 1570
+  },
+  {
+    "id": 546,
+    "path": "pause/pausebg_en.pbg.z",
+    "offset": 224405504,
+    "size": 1461
+  },
+  {
+    "id": 547,
+    "path": "pause/pausebg_es.pbg.z",
+    "offset": 224407040,
+    "size": 1549
+  },
+  {
+    "id": 548,
+    "path": "pause/pausebg_fr.pbg.z",
+    "offset": 224409088,
+    "size": 1507
+  },
+  {
+    "id": 549,
+    "path": "pause/pausebg_it.pbg.z",
+    "offset": 224410624,
+    "size": 1543
+  },
+  {
+    "id": 550,
+    "path": "pause/pauseicon.NSCR.z",
+    "offset": 224412672,
+    "size": 117
+  },
+  {
+    "id": 551,
+    "path": "rpg/ef/co.p2",
+    "offset": 235694080,
+    "size": 328192
+  },
+  {
+    "id": 552,
+    "path": "rpg/ef/ec.z",
+    "offset": 236022272,
+    "size": 1808
+  },
+  {
+    "id": 553,
+    "path": "rpg/ef/kage.p2",
+    "offset": 236024320,
+    "size": 2048
+  },
+  {
+    "id": 554,
+    "path": "rpg/en/00.p2",
+    "offset": 234673664,
+    "size": 25600
+  },
+  {
+    "id": 555,
+    "path": "rpg/en/02.p2",
+    "offset": 234699264,
+    "size": 26624
+  },
+  {
+    "id": 556,
+    "path": "rpg/en/03.p.z",
+    "offset": 234725888,
+    "size": 322
+  },
+  {
+    "id": 557,
+    "path": "rpg/en/03.p2",
+    "offset": 234726400,
+    "size": 44544
+  },
+  {
+    "id": 558,
+    "path": "rpg/en/04.p2",
+    "offset": 234770944,
+    "size": 14336
+  },
+  {
+    "id": 559,
+    "path": "rpg/en/05.p2",
+    "offset": 234785280,
+    "size": 14336
+  },
+  {
+    "id": 560,
+    "path": "rpg/en/06.p2",
+    "offset": 234799616,
+    "size": 12800
+  },
+  {
+    "id": 561,
+    "path": "rpg/en/07.p2",
+    "offset": 234812416,
+    "size": 21504
+  },
+  {
+    "id": 562,
+    "path": "rpg/en/10.p2",
+    "offset": 234833920,
+    "size": 26112
+  },
+  {
+    "id": 563,
+    "path": "rpg/en/11.p2",
+    "offset": 234860032,
+    "size": 26624
+  },
+  {
+    "id": 564,
+    "path": "rpg/en/12.p2",
+    "offset": 234886656,
+    "size": 43520
+  },
+  {
+    "id": 565,
+    "path": "rpg/en/14.p2",
+    "offset": 234930176,
+    "size": 29696
+  },
+  {
+    "id": 566,
+    "path": "rpg/en/15.p2",
+    "offset": 234959872,
+    "size": 47616
+  },
+  {
+    "id": 567,
+    "path": "rpg/en/16.p.z",
+    "offset": 235007488,
+    "size": 315
+  },
+  {
+    "id": 568,
+    "path": "rpg/en/16.p2",
+    "offset": 235008000,
+    "size": 49664
+  },
+  {
+    "id": 569,
+    "path": "rpg/en/17.p2",
+    "offset": 235057664,
+    "size": 34304
+  },
+  {
+    "id": 570,
+    "path": "rpg/en/18.p2",
+    "offset": 235091968,
+    "size": 49664
+  },
+  {
+    "id": 571,
+    "path": "rpg/en/21.p2",
+    "offset": 235141632,
+    "size": 32768
+  },
+  {
+    "id": 572,
+    "path": "rpg/en/22.p2",
+    "offset": 235174400,
+    "size": 111104
+  },
+  {
+    "id": 573,
+    "path": "rpg/en/23.p2",
+    "offset": 235285504,
+    "size": 60928
+  },
+  {
+    "id": 574,
+    "path": "rpg/en/24.p2",
+    "offset": 235346432,
+    "size": 78336
+  },
+  {
+    "id": 575,
+    "path": "rpg/en/25.p2",
+    "offset": 235424768,
+    "size": 75776
+  },
+  {
+    "id": 576,
+    "path": "rpg/en/26.p2",
+    "offset": 235500544,
+    "size": 112128
+  },
+  {
+    "id": 577,
+    "path": "rpg/en/28.p2",
+    "offset": 235612672,
+    "size": 81408
+  },
+  {
+    "id": 578,
+    "path": "rpg/enp/BL",
+    "offset": 236026368,
+    "size": 2004
+  },
+  {
+    "id": 579,
+    "path": "rpg/enp/EP",
+    "offset": 236028416,
+    "size": 6164
+  },
+  {
+    "id": 580,
+    "path": "rpg/enp/PP",
+    "offset": 236035072,
+    "size": 1460
+  },
+  {
+    "id": 581,
+    "path": "rpg/pl/cl/cl.p2",
+    "offset": 234475520,
+    "size": 197120
+  },
+  {
+    "id": 582,
+    "path": "rpg/pl/cl/tg.p.z",
+    "offset": 234672640,
+    "size": 523
+  },
+  {
+    "id": 583,
+    "path": "rpg/pl/he/he.p2",
+    "offset": 234355712,
+    "size": 118784
+  },
+  {
+    "id": 584,
+    "path": "rpg/pl/he/tg.p.z",
+    "offset": 234474496,
+    "size": 610
+  },
+  {
+    "id": 585,
+    "path": "rpg/pl/so/so.p2",
+    "offset": 234080256,
+    "size": 145408
+  },
+  {
+    "id": 586,
+    "path": "rpg/pl/so/tg.p.z",
+    "offset": 234225664,
+    "size": 942
+  },
+  {
+    "id": 587,
+    "path": "rpg/pl/so/we.p2",
+    "offset": 234226688,
+    "size": 90112
+  },
+  {
+    "id": 588,
+    "path": "rpg/pl/so/we00.p2",
+    "offset": 234316800,
+    "size": 38912
+  },
+  {
+    "id": 589,
+    "path": "rpg/ui/de.p.z",
+    "offset": 236040192,
+    "size": 1762
+  },
+  {
+    "id": 590,
+    "path": "rpg/ui/en.p.z",
+    "offset": 236036608,
+    "size": 1422
+  },
+  {
+    "id": 591,
+    "path": "rpg/ui/es.p.z",
+    "offset": 236044288,
+    "size": 1775
+  },
+  {
+    "id": 592,
+    "path": "rpg/ui/fr.p.z",
+    "offset": 236038144,
+    "size": 1637
+  },
+  {
+    "id": 593,
+    "path": "rpg/ui/it.p.z",
+    "offset": 236042240,
+    "size": 1819
+  },
+  {
+    "id": 594,
+    "path": "sd/sound_data.sdat",
+    "offset": 1973248,
+    "size": 42860400
+  },
+  {
+    "id": 595,
+    "path": "sf/sf.p2",
+    "offset": 46808064,
+    "size": 734720
+  },
+  {
+    "id": 596,
+    "path": "sf/sf.z",
+    "offset": 47542784,
+    "size": 8740
+  },
+  {
+    "id": 597,
+    "path": "sf/sffont_10.nftr",
+    "offset": 46777344,
+    "size": 14632
+  },
+  {
+    "id": 598,
+    "path": "sf/sffont_8.nftr",
+    "offset": 46792192,
+    "size": 15824
+  },
+  {
+    "id": 599,
+    "path": "text/font_eu_08.nftr",
+    "offset": 44833792,
+    "size": 2956
+  },
+  {
+    "id": 600,
+    "path": "text/font_eu_08s.nftr",
+    "offset": 44836864,
+    "size": 2956
+  },
+  {
+    "id": 601,
+    "path": "text/font_eu_10.nftr",
+    "offset": 44839936,
+    "size": 6368
+  },
+  {
+    "id": 602,
+    "path": "text/font_eu_10s.nftr",
+    "offset": 44846592,
+    "size": 6368
+  },
+  {
+    "id": 603,
+    "path": "text/font_jp_08.nftr",
+    "offset": 44853248,
+    "size": 5032
+  },
+  {
+    "id": 604,
+    "path": "text/font_jp_10.nftr",
+    "offset": 44858368,
+    "size": 44036
+  },
+  {
+    "id": 605,
+    "path": "ttl/title_de.s.z",
+    "offset": 224413184,
+    "size": 209
+  },
+  {
+    "id": 606,
+    "path": "ttl/title_en.s.z",
+    "offset": 224413696,
+    "size": 189
+  },
+  {
+    "id": 607,
+    "path": "ttl/title_es.s.z",
+    "offset": 224414208,
+    "size": 206
+  },
+  {
+    "id": 608,
+    "path": "ttl/title_fr.s.z",
+    "offset": 224414720,
+    "size": 220
+  },
+  {
+    "id": 609,
+    "path": "ttl/title_it.s.z",
+    "offset": 224415232,
+    "size": 189
+  },
+  {
+    "id": 610,
+    "path": "ttl/ttl.p2",
+    "offset": 224415744,
+    "size": 96768
+  },
+  {
+    "id": 611,
+    "path": "ttl/ttl_de.p2",
+    "offset": 224512512,
+    "size": 27648
+  },
+  {
+    "id": 612,
+    "path": "ttl/ttl_en.p2",
+    "offset": 224540160,
+    "size": 28160
+  },
+  {
+    "id": 613,
+    "path": "ttl/ttl_es.p2",
+    "offset": 224568320,
+    "size": 28672
+  },
+  {
+    "id": 614,
+    "path": "ttl/ttl_fr.p2",
+    "offset": 224596992,
+    "size": 28672
+  },
+  {
+    "id": 615,
+    "path": "ttl/ttl_it.p2",
+    "offset": 224625664,
+    "size": 29184
+  },
+  {
+    "id": 616,
+    "path": "ui/smx_map.z",
+    "offset": 227988992,
+    "size": 3424
+  },
+  {
+    "id": 617,
+    "path": "ui/btl/adnum_de.p2",
+    "offset": 227992576,
+    "size": 3584
+  },
+  {
+    "id": 618,
+    "path": "ui/btl/adnum_en.p2",
+    "offset": 227996160,
+    "size": 3584
+  },
+  {
+    "id": 619,
+    "path": "ui/btl/adnum_es.p2",
+    "offset": 227999744,
+    "size": 3584
+  },
+  {
+    "id": 620,
+    "path": "ui/btl/adnum_fr.p2",
+    "offset": 228003328,
+    "size": 3584
+  },
+  {
+    "id": 621,
+    "path": "ui/btl/adnum_it.p2",
+    "offset": 228006912,
+    "size": 3584
+  },
+  {
+    "id": 622,
+    "path": "ui/btl/adnum_ja.p2",
+    "offset": 228010496,
+    "size": 3584
+  },
+  {
+    "id": 623,
+    "path": "ui/btl/avatar.p2",
+    "offset": 228014080,
+    "size": 10240
+  },
+  {
+    "id": 624,
+    "path": "ui/btl/btl_de.p2",
+    "offset": 228024320,
+    "size": 93184
+  },
+  {
+    "id": 625,
+    "path": "ui/btl/btl_en.p2",
+    "offset": 228117504,
+    "size": 91136
+  },
+  {
+    "id": 626,
+    "path": "ui/btl/btl_es.p2",
+    "offset": 228208640,
+    "size": 93184
+  },
+  {
+    "id": 627,
+    "path": "ui/btl/btl_fr.p2",
+    "offset": 228301824,
+    "size": 89600
+  },
+  {
+    "id": 628,
+    "path": "ui/btl/btl_it.p2",
+    "offset": 228391424,
+    "size": 92160
+  },
+  {
+    "id": 629,
+    "path": "ui/btl/btlui.p2",
+    "offset": 228483584,
+    "size": 138240
+  },
+  {
+    "id": 630,
+    "path": "ui/btl/face.p2",
+    "offset": 228621824,
+    "size": 105472
+  },
+  {
+    "id": 631,
+    "path": "ui/btl/gw.p2",
+    "offset": 228727296,
+    "size": 117760
+  },
+  {
+    "id": 632,
+    "path": "ui/btl/gw_de.p2",
+    "offset": 228845056,
+    "size": 2048
+  },
+  {
+    "id": 633,
+    "path": "ui/btl/gw_en.p2",
+    "offset": 228847104,
+    "size": 2048
+  },
+  {
+    "id": 634,
+    "path": "ui/btl/gw_es.p2",
+    "offset": 228849152,
+    "size": 2048
+  },
+  {
+    "id": 635,
+    "path": "ui/btl/gw_fr.p2",
+    "offset": 228851200,
+    "size": 2048
+  },
+  {
+    "id": 636,
+    "path": "ui/btl/gw_it.p2",
+    "offset": 228853248,
+    "size": 2048
+  },
+  {
+    "id": 637,
+    "path": "ui/btl/map_de.p2",
+    "offset": 228855296,
+    "size": 4608
+  },
+  {
+    "id": 638,
+    "path": "ui/btl/map_en.p2",
+    "offset": 228859904,
+    "size": 4608
+  },
+  {
+    "id": 639,
+    "path": "ui/btl/map_es.p2",
+    "offset": 228864512,
+    "size": 4608
+  },
+  {
+    "id": 640,
+    "path": "ui/btl/map_fr.p2",
+    "offset": 228869120,
+    "size": 4608
+  },
+  {
+    "id": 641,
+    "path": "ui/btl/map_it.p2",
+    "offset": 228873728,
+    "size": 4608
+  },
+  {
+    "id": 642,
+    "path": "ui/btl/mapchr.p2",
+    "offset": 228878336,
+    "size": 176128
+  },
+  {
+    "id": 643,
+    "path": "ui/btl/nl.pobj.z",
+    "offset": 229054464,
+    "size": 4293
+  },
+  {
+    "id": 644,
+    "path": "ui/btl/nl.ui.z",
+    "offset": 229059072,
+    "size": 40
+  },
+  {
+    "id": 645,
+    "path": "ui/btl/str_de.p2",
+    "offset": 229059584,
+    "size": 6656
+  },
+  {
+    "id": 646,
+    "path": "ui/btl/str_en.p2",
+    "offset": 229066240,
+    "size": 7168
+  },
+  {
+    "id": 647,
+    "path": "ui/btl/str_es.p2",
+    "offset": 229073408,
+    "size": 8192
+  },
+  {
+    "id": 648,
+    "path": "ui/btl/str_fr.p2",
+    "offset": 229081600,
+    "size": 7680
+  },
+  {
+    "id": 649,
+    "path": "ui/btl/str_it.p2",
+    "offset": 229089280,
+    "size": 7680
+  },
+  {
+    "id": 650,
+    "path": "ui/btl/w_de.p2",
+    "offset": 229096960,
+    "size": 22016
+  },
+  {
+    "id": 651,
+    "path": "ui/btl/w_en.p2",
+    "offset": 229118976,
+    "size": 22528
+  },
+  {
+    "id": 652,
+    "path": "ui/btl/w_es.p2",
+    "offset": 229141504,
+    "size": 21504
+  },
+  {
+    "id": 653,
+    "path": "ui/btl/w_fr.p2",
+    "offset": 229163008,
+    "size": 22528
+  },
+  {
+    "id": 654,
+    "path": "ui/btl/w_it.p2",
+    "offset": 229185536,
+    "size": 20992
+  },
+  {
+    "id": 655,
+    "path": "ui/btl/wres.p2",
+    "offset": 229206528,
+    "size": 12800
+  },
+  {
+    "id": 656,
+    "path": "ui/eventui/eventui.p2f",
+    "offset": 229219328,
+    "size": 19456
+  },
+  {
+    "id": 657,
+    "path": "ui/menu/cm.p2",
+    "offset": 229238784,
+    "size": 36864
+  },
+  {
+    "id": 658,
+    "path": "ui/menu/cmdmtx.p2",
+    "offset": 229275648,
+    "size": 27648
+  },
+  {
+    "id": 659,
+    "path": "ui/menu/cmnmtx.p2",
+    "offset": 229303296,
+    "size": 14336
+  },
+  {
+    "id": 660,
+    "path": "ui/menu/cs.p2",
+    "offset": 229317632,
+    "size": 82944
+  },
+  {
+    "id": 661,
+    "path": "ui/menu/equmtx.p2",
+    "offset": 229400576,
+    "size": 17408
+  },
+  {
+    "id": 662,
+    "path": "ui/menu/quest.p2",
+    "offset": 229417984,
+    "size": 8192
+  },
+  {
+    "id": 663,
+    "path": "ui/menu/sp.p2",
+    "offset": 229426176,
+    "size": 17408
+  },
+  {
+    "id": 664,
+    "path": "ui/menu/stamtx.p2",
+    "offset": 229443584,
+    "size": 76800
+  },
+  {
+    "id": 665,
+    "path": "ui/menu/sv.p2",
+    "offset": 229520384,
+    "size": 17408
+  },
+  {
+    "id": 666,
+    "path": "ui/menu/tips.p2",
+    "offset": 229537792,
+    "size": 69632
+  },
+  {
+    "id": 667,
+    "path": "ui/menu/tutorial.p2",
+    "offset": 229607424,
+    "size": 8704
+  },
+  {
+    "id": 668,
+    "path": "ui/menu/ws.p2",
+    "offset": 229616128,
+    "size": 104448
+  },
+  {
+    "id": 669,
+    "path": "ui/menu/de/cm.p2",
+    "offset": 230008320,
+    "size": 4096
+  },
+  {
+    "id": 670,
+    "path": "ui/menu/de/cmdmtx.p2",
+    "offset": 230012416,
+    "size": 12800
+  },
+  {
+    "id": 671,
+    "path": "ui/menu/de/cmnmtx.p2",
+    "offset": 230025216,
+    "size": 6656
+  },
+  {
+    "id": 672,
+    "path": "ui/menu/de/cs.p2",
+    "offset": 230031872,
+    "size": 2560
+  },
+  {
+    "id": 673,
+    "path": "ui/menu/de/equmtx.p2",
+    "offset": 230034432,
+    "size": 1536
+  },
+  {
+    "id": 674,
+    "path": "ui/menu/de/quest.p2",
+    "offset": 230035968,
+    "size": 1024
+  },
+  {
+    "id": 675,
+    "path": "ui/menu/de/sp.p2",
+    "offset": 230036992,
+    "size": 3072
+  },
+  {
+    "id": 676,
+    "path": "ui/menu/de/stamtx.p2",
+    "offset": 230040064,
+    "size": 17408
+  },
+  {
+    "id": 677,
+    "path": "ui/menu/de/sv.p2",
+    "offset": 230057472,
+    "size": 3584
+  },
+  {
+    "id": 678,
+    "path": "ui/menu/de/tips.p2",
+    "offset": 230061056,
+    "size": 1536
+  },
+  {
+    "id": 679,
+    "path": "ui/menu/de/tutorial.p2",
+    "offset": 230062592,
+    "size": 2048
+  },
+  {
+    "id": 680,
+    "path": "ui/menu/de/ws.p2",
+    "offset": 230064640,
+    "size": 5120
+  },
+  {
+    "id": 681,
+    "path": "ui/menu/en/cm.p2",
+    "offset": 229885440,
+    "size": 3584
+  },
+  {
+    "id": 682,
+    "path": "ui/menu/en/cmdmtx.p2",
+    "offset": 229889024,
+    "size": 13312
+  },
+  {
+    "id": 683,
+    "path": "ui/menu/en/cmnmtx.p2",
+    "offset": 229902336,
+    "size": 6144
+  },
+  {
+    "id": 684,
+    "path": "ui/menu/en/cs.p2",
+    "offset": 229908480,
+    "size": 2560
+  },
+  {
+    "id": 685,
+    "path": "ui/menu/en/equmtx.p2",
+    "offset": 229911040,
+    "size": 1536
+  },
+  {
+    "id": 686,
+    "path": "ui/menu/en/quest.p2",
+    "offset": 229912576,
+    "size": 1024
+  },
+  {
+    "id": 687,
+    "path": "ui/menu/en/sp.p2",
+    "offset": 229913600,
+    "size": 3072
+  },
+  {
+    "id": 688,
+    "path": "ui/menu/en/stamtx.p2",
+    "offset": 229916672,
+    "size": 17408
+  },
+  {
+    "id": 689,
+    "path": "ui/menu/en/sv.p2",
+    "offset": 229934080,
+    "size": 3584
+  },
+  {
+    "id": 690,
+    "path": "ui/menu/en/tips.p2",
+    "offset": 229937664,
+    "size": 1536
+  },
+  {
+    "id": 691,
+    "path": "ui/menu/en/tutorial.p2",
+    "offset": 229939200,
+    "size": 2048
+  },
+  {
+    "id": 692,
+    "path": "ui/menu/en/ws.p2",
+    "offset": 229941248,
+    "size": 5120
+  },
+  {
+    "id": 693,
+    "path": "ui/menu/es/cm.p2",
+    "offset": 230131712,
+    "size": 3584
+  },
+  {
+    "id": 694,
+    "path": "ui/menu/es/cmdmtx.p2",
+    "offset": 230135296,
+    "size": 12800
+  },
+  {
+    "id": 695,
+    "path": "ui/menu/es/cmnmtx.p2",
+    "offset": 230148096,
+    "size": 6144
+  },
+  {
+    "id": 696,
+    "path": "ui/menu/es/cs.p2",
+    "offset": 230154240,
+    "size": 2048
+  },
+  {
+    "id": 697,
+    "path": "ui/menu/es/equmtx.p2",
+    "offset": 230156288,
+    "size": 1536
+  },
+  {
+    "id": 698,
+    "path": "ui/menu/es/quest.p2",
+    "offset": 230157824,
+    "size": 1024
+  },
+  {
+    "id": 699,
+    "path": "ui/menu/es/sp.p2",
+    "offset": 230158848,
+    "size": 3072
+  },
+  {
+    "id": 700,
+    "path": "ui/menu/es/stamtx.p2",
+    "offset": 230161920,
+    "size": 17408
+  },
+  {
+    "id": 701,
+    "path": "ui/menu/es/sv.p2",
+    "offset": 230179328,
+    "size": 3584
+  },
+  {
+    "id": 702,
+    "path": "ui/menu/es/tips.p2",
+    "offset": 230182912,
+    "size": 1536
+  },
+  {
+    "id": 703,
+    "path": "ui/menu/es/tutorial.p2",
+    "offset": 230184448,
+    "size": 2048
+  },
+  {
+    "id": 704,
+    "path": "ui/menu/es/ws.p2",
+    "offset": 230186496,
+    "size": 5120
+  },
+  {
+    "id": 705,
+    "path": "ui/menu/fr/cm.p2",
+    "offset": 229946368,
+    "size": 3584
+  },
+  {
+    "id": 706,
+    "path": "ui/menu/fr/cmdmtx.p2",
+    "offset": 229949952,
+    "size": 12800
+  },
+  {
+    "id": 707,
+    "path": "ui/menu/fr/cmnmtx.p2",
+    "offset": 229962752,
+    "size": 6144
+  },
+  {
+    "id": 708,
+    "path": "ui/menu/fr/cs.p2",
+    "offset": 229968896,
+    "size": 2560
+  },
+  {
+    "id": 709,
+    "path": "ui/menu/fr/equmtx.p2",
+    "offset": 229971456,
+    "size": 1536
+  },
+  {
+    "id": 710,
+    "path": "ui/menu/fr/quest.p2",
+    "offset": 229972992,
+    "size": 1024
+  },
+  {
+    "id": 711,
+    "path": "ui/menu/fr/sp.p2",
+    "offset": 229974016,
+    "size": 3584
+  },
+  {
+    "id": 712,
+    "path": "ui/menu/fr/stamtx.p2",
+    "offset": 229977600,
+    "size": 17408
+  },
+  {
+    "id": 713,
+    "path": "ui/menu/fr/sv.p2",
+    "offset": 229995008,
+    "size": 4096
+  },
+  {
+    "id": 714,
+    "path": "ui/menu/fr/tips.p2",
+    "offset": 229999104,
+    "size": 1536
+  },
+  {
+    "id": 715,
+    "path": "ui/menu/fr/tutorial.p2",
+    "offset": 230000640,
+    "size": 2048
+  },
+  {
+    "id": 716,
+    "path": "ui/menu/fr/ws.p2",
+    "offset": 230002688,
+    "size": 5632
+  },
+  {
+    "id": 717,
+    "path": "ui/menu/it/cm.p2",
+    "offset": 230069760,
+    "size": 4096
+  },
+  {
+    "id": 718,
+    "path": "ui/menu/it/cmdmtx.p2",
+    "offset": 230073856,
+    "size": 13312
+  },
+  {
+    "id": 719,
+    "path": "ui/menu/it/cmnmtx.p2",
+    "offset": 230087168,
+    "size": 6144
+  },
+  {
+    "id": 720,
+    "path": "ui/menu/it/cs.p2",
+    "offset": 230093312,
+    "size": 2560
+  },
+  {
+    "id": 721,
+    "path": "ui/menu/it/equmtx.p2",
+    "offset": 230095872,
+    "size": 1536
+  },
+  {
+    "id": 722,
+    "path": "ui/menu/it/quest.p2",
+    "offset": 230097408,
+    "size": 1024
+  },
+  {
+    "id": 723,
+    "path": "ui/menu/it/sp.p2",
+    "offset": 230098432,
+    "size": 3584
+  },
+  {
+    "id": 724,
+    "path": "ui/menu/it/stamtx.p2",
+    "offset": 230102016,
+    "size": 17920
+  },
+  {
+    "id": 725,
+    "path": "ui/menu/it/sv.p2",
+    "offset": 230119936,
+    "size": 3584
+  },
+  {
+    "id": 726,
+    "path": "ui/menu/it/tips.p2",
+    "offset": 230123520,
+    "size": 1536
+  },
+  {
+    "id": 727,
+    "path": "ui/menu/it/tutorial.p2",
+    "offset": 230125056,
+    "size": 2048
+  },
+  {
+    "id": 728,
+    "path": "ui/menu/it/ws.p2",
+    "offset": 230127104,
+    "size": 4608
+  },
+  {
+    "id": 729,
+    "path": "ui/menu/str/de/cd.s.z",
+    "offset": 229784576,
+    "size": 101
+  },
+  {
+    "id": 730,
+    "path": "ui/menu/str/de/config.s.z",
+    "offset": 229785088,
+    "size": 1648
+  },
+  {
+    "id": 731,
+    "path": "ui/menu/str/de/cs.s.z",
+    "offset": 229787136,
+    "size": 276
+  },
+  {
+    "id": 732,
+    "path": "ui/menu/str/de/list.s.z",
+    "offset": 229787648,
+    "size": 1736
+  },
+  {
+    "id": 733,
+    "path": "ui/menu/str/de/matrix.s.z",
+    "offset": 229789696,
+    "size": 5497
+  },
+  {
+    "id": 734,
+    "path": "ui/menu/str/de/qst.s.z",
+    "offset": 229795328,
+    "size": 62
+  },
+  {
+    "id": 735,
+    "path": "ui/menu/str/de/root.s.z",
+    "offset": 229795840,
+    "size": 723
+  },
+  {
+    "id": 736,
+    "path": "ui/menu/str/de/save.s.z",
+    "offset": 229796864,
+    "size": 583
+  },
+  {
+    "id": 737,
+    "path": "ui/menu/str/de/share.s.z",
+    "offset": 229797888,
+    "size": 51
+  },
+  {
+    "id": 738,
+    "path": "ui/menu/str/de/shop.s.z",
+    "offset": 229798400,
+    "size": 309
+  },
+  {
+    "id": 739,
+    "path": "ui/menu/str/de/smenu.s.z",
+    "offset": 229798912,
+    "size": 661
+  },
+  {
+    "id": 740,
+    "path": "ui/menu/str/de/status.s.z",
+    "offset": 229799936,
+    "size": 786
+  },
+  {
+    "id": 741,
+    "path": "ui/menu/str/de/tuto.s.z",
+    "offset": 229800960,
+    "size": 14711
+  },
+  {
+    "id": 742,
+    "path": "ui/menu/str/de/wsb.s.z",
+    "offset": 229815808,
+    "size": 452
+  },
+  {
+    "id": 743,
+    "path": "ui/menu/str/de/wst.s.z",
+    "offset": 229816320,
+    "size": 1032
+  },
+  {
+    "id": 744,
+    "path": "ui/menu/str/en/cd.s.z",
+    "offset": 229720576,
+    "size": 89
+  },
+  {
+    "id": 745,
+    "path": "ui/menu/str/en/config.s.z",
+    "offset": 229721088,
+    "size": 1712
+  },
+  {
+    "id": 746,
+    "path": "ui/menu/str/en/cs.s.z",
+    "offset": 229723136,
+    "size": 295
+  },
+  {
+    "id": 747,
+    "path": "ui/menu/str/en/list.s.z",
+    "offset": 229723648,
+    "size": 1688
+  },
+  {
+    "id": 748,
+    "path": "ui/menu/str/en/matrix.s.z",
+    "offset": 229725696,
+    "size": 5233
+  },
+  {
+    "id": 749,
+    "path": "ui/menu/str/en/qst.s.z",
+    "offset": 229731328,
+    "size": 59
+  },
+  {
+    "id": 750,
+    "path": "ui/menu/str/en/root.s.z",
+    "offset": 229731840,
+    "size": 453
+  },
+  {
+    "id": 751,
+    "path": "ui/menu/str/en/save.s.z",
+    "offset": 229732352,
+    "size": 534
+  },
+  {
+    "id": 752,
+    "path": "ui/menu/str/en/share.s.z",
+    "offset": 229733376,
+    "size": 48
+  },
+  {
+    "id": 753,
+    "path": "ui/menu/str/en/shop.s.z",
+    "offset": 229733888,
+    "size": 326
+  },
+  {
+    "id": 754,
+    "path": "ui/menu/str/en/smenu.s.z",
+    "offset": 229734400,
+    "size": 639
+  },
+  {
+    "id": 755,
+    "path": "ui/menu/str/en/status.s.z",
+    "offset": 229735424,
+    "size": 754
+  },
+  {
+    "id": 756,
+    "path": "ui/menu/str/en/tuto.s.z",
+    "offset": 229736448,
+    "size": 13766
+  },
+  {
+    "id": 757,
+    "path": "ui/menu/str/en/wsb.s.z",
+    "offset": 229750272,
+    "size": 421
+  },
+  {
+    "id": 758,
+    "path": "ui/menu/str/en/wst.s.z",
+    "offset": 229750784,
+    "size": 1030
+  },
+  {
+    "id": 759,
+    "path": "ui/menu/str/es/cd.s.z",
+    "offset": 229851136,
+    "size": 94
+  },
+  {
+    "id": 760,
+    "path": "ui/menu/str/es/config.s.z",
+    "offset": 229851648,
+    "size": 1722
+  },
+  {
+    "id": 761,
+    "path": "ui/menu/str/es/cs.s.z",
+    "offset": 229853696,
+    "size": 335
+  },
+  {
+    "id": 762,
+    "path": "ui/menu/str/es/list.s.z",
+    "offset": 229854208,
+    "size": 1805
+  },
+  {
+    "id": 763,
+    "path": "ui/menu/str/es/matrix.s.z",
+    "offset": 229856256,
+    "size": 5387
+  },
+  {
+    "id": 764,
+    "path": "ui/menu/str/es/qst.s.z",
+    "offset": 229861888,
+    "size": 57
+  },
+  {
+    "id": 765,
+    "path": "ui/menu/str/es/root.s.z",
+    "offset": 229862400,
+    "size": 753
+  },
+  {
+    "id": 766,
+    "path": "ui/menu/str/es/save.s.z",
+    "offset": 229863424,
+    "size": 526
+  },
+  {
+    "id": 767,
+    "path": "ui/menu/str/es/share.s.z",
+    "offset": 229864448,
+    "size": 62
+  },
+  {
+    "id": 768,
+    "path": "ui/menu/str/es/shop.s.z",
+    "offset": 229864960,
+    "size": 587
+  },
+  {
+    "id": 769,
+    "path": "ui/menu/str/es/smenu.s.z",
+    "offset": 229865984,
+    "size": 645
+  },
+  {
+    "id": 770,
+    "path": "ui/menu/str/es/status.s.z",
+    "offset": 229867008,
+    "size": 752
+  },
+  {
+    "id": 771,
+    "path": "ui/menu/str/es/tuto.s.z",
+    "offset": 229868032,
+    "size": 15152
+  },
+  {
+    "id": 772,
+    "path": "ui/menu/str/es/wsb.s.z",
+    "offset": 229883392,
+    "size": 412
+  },
+  {
+    "id": 773,
+    "path": "ui/menu/str/es/wst.s.z",
+    "offset": 229883904,
+    "size": 1074
+  },
+  {
+    "id": 774,
+    "path": "ui/menu/str/fr/cd.s.z",
+    "offset": 229752320,
+    "size": 85
+  },
+  {
+    "id": 775,
+    "path": "ui/menu/str/fr/config.s.z",
+    "offset": 229752832,
+    "size": 1682
+  },
+  {
+    "id": 776,
+    "path": "ui/menu/str/fr/cs.s.z",
+    "offset": 229754880,
+    "size": 346
+  },
+  {
+    "id": 777,
+    "path": "ui/menu/str/fr/list.s.z",
+    "offset": 229755392,
+    "size": 1707
+  },
+  {
+    "id": 778,
+    "path": "ui/menu/str/fr/matrix.s.z",
+    "offset": 229757440,
+    "size": 4962
+  },
+  {
+    "id": 779,
+    "path": "ui/menu/str/fr/qst.s.z",
+    "offset": 229762560,
+    "size": 65
+  },
+  {
+    "id": 780,
+    "path": "ui/menu/str/fr/root.s.z",
+    "offset": 229763072,
+    "size": 558
+  },
+  {
+    "id": 781,
+    "path": "ui/menu/str/fr/save.s.z",
+    "offset": 229764096,
+    "size": 568
+  },
+  {
+    "id": 782,
+    "path": "ui/menu/str/fr/share.s.z",
+    "offset": 229765120,
+    "size": 41
+  },
+  {
+    "id": 783,
+    "path": "ui/menu/str/fr/shop.s.z",
+    "offset": 229765632,
+    "size": 562
+  },
+  {
+    "id": 784,
+    "path": "ui/menu/str/fr/smenu.s.z",
+    "offset": 229766656,
+    "size": 663
+  },
+  {
+    "id": 785,
+    "path": "ui/menu/str/fr/status.s.z",
+    "offset": 229767680,
+    "size": 764
+  },
+  {
+    "id": 786,
+    "path": "ui/menu/str/fr/tuto.s.z",
+    "offset": 229768704,
+    "size": 13773
+  },
+  {
+    "id": 787,
+    "path": "ui/menu/str/fr/wsb.s.z",
+    "offset": 229782528,
+    "size": 450
+  },
+  {
+    "id": 788,
+    "path": "ui/menu/str/fr/wst.s.z",
+    "offset": 229783040,
+    "size": 1032
+  },
+  {
+    "id": 789,
+    "path": "ui/menu/str/it/cd.s.z",
+    "offset": 229817856,
+    "size": 88
+  },
+  {
+    "id": 790,
+    "path": "ui/menu/str/it/config.s.z",
+    "offset": 229818368,
+    "size": 1627
+  },
+  {
+    "id": 791,
+    "path": "ui/menu/str/it/cs.s.z",
+    "offset": 229820416,
+    "size": 415
+  },
+  {
+    "id": 792,
+    "path": "ui/menu/str/it/list.s.z",
+    "offset": 229820928,
+    "size": 1602
+  },
+  {
+    "id": 793,
+    "path": "ui/menu/str/it/matrix.s.z",
+    "offset": 229822976,
+    "size": 5113
+  },
+  {
+    "id": 794,
+    "path": "ui/menu/str/it/qst.s.z",
+    "offset": 229828096,
+    "size": 64
+  },
+  {
+    "id": 795,
+    "path": "ui/menu/str/it/root.s.z",
+    "offset": 229828608,
+    "size": 635
+  },
+  {
+    "id": 796,
+    "path": "ui/menu/str/it/save.s.z",
+    "offset": 229829632,
+    "size": 554
+  },
+  {
+    "id": 797,
+    "path": "ui/menu/str/it/share.s.z",
+    "offset": 229830656,
+    "size": 49
+  },
+  {
+    "id": 798,
+    "path": "ui/menu/str/it/shop.s.z",
+    "offset": 229831168,
+    "size": 591
+  },
+  {
+    "id": 799,
+    "path": "ui/menu/str/it/smenu.s.z",
+    "offset": 229832192,
+    "size": 623
+  },
+  {
+    "id": 800,
+    "path": "ui/menu/str/it/status.s.z",
+    "offset": 229833216,
+    "size": 726
+  },
+  {
+    "id": 801,
+    "path": "ui/menu/str/it/title.s.z",
+    "offset": 229834240,
+    "size": 18
+  },
+  {
+    "id": 802,
+    "path": "ui/menu/str/it/tuto.s.z",
+    "offset": 229834752,
+    "size": 14841
+  },
+  {
+    "id": 803,
+    "path": "ui/menu/str/it/wsb.s.z",
+    "offset": 229849600,
+    "size": 407
+  },
+  {
+    "id": 804,
+    "path": "ui/menu/str/it/wst.s.z",
+    "offset": 229850112,
+    "size": 1002
+  },
+  {
+    "id": 805,
+    "path": "ui/report/character.p2f",
+    "offset": 236046336,
+    "size": 7168
+  },
+  {
+    "id": 806,
+    "path": "ui/report/enemy.p2f",
+    "offset": 236053504,
+    "size": 7680
+  },
+  {
+    "id": 807,
+    "path": "ui/report/enmmdl.p2",
+    "offset": 236061184,
+    "size": 1148928
+  },
+  {
+    "id": 808,
+    "path": "ui/report/item.p2f",
+    "offset": 237210112,
+    "size": 76288
+  },
+  {
+    "id": 809,
+    "path": "ui/report/story.p2f",
+    "offset": 237286400,
+    "size": 596480
+  },
+  {
+    "id": 810,
+    "path": "ui/report/theater.p2f",
+    "offset": 237882880,
+    "size": 107008
+  },
+  {
+    "id": 811,
+    "path": "ui/report/top.p2f",
+    "offset": 237989888,
+    "size": 14848
+  },
+  {
+    "id": 812,
+    "path": "ui/report/trophy.p2f",
+    "offset": 238004736,
+    "size": 69120
+  },
+  {
+    "id": 813,
+    "path": "ui/report/de/character.p2f",
+    "offset": 238276608,
+    "size": 1536
+  },
+  {
+    "id": 814,
+    "path": "ui/report/de/character_obj.p2f",
+    "offset": 238278144,
+    "size": 1024
+  },
+  {
+    "id": 815,
+    "path": "ui/report/de/enemy.p2f",
+    "offset": 238279168,
+    "size": 1536
+  },
+  {
+    "id": 816,
+    "path": "ui/report/de/enemy_obj.p2f",
+    "offset": 238280704,
+    "size": 1024
+  },
+  {
+    "id": 817,
+    "path": "ui/report/de/item.p2f",
+    "offset": 238281728,
+    "size": 1536
+  },
+  {
+    "id": 818,
+    "path": "ui/report/de/item_imd.p2f",
+    "offset": 238283264,
+    "size": 1536
+  },
+  {
+    "id": 819,
+    "path": "ui/report/de/story.p2f",
+    "offset": 238284800,
+    "size": 1536
+  },
+  {
+    "id": 820,
+    "path": "ui/report/de/story_obj.p2f",
+    "offset": 238286336,
+    "size": 1024
+  },
+  {
+    "id": 821,
+    "path": "ui/report/de/theater.p2f",
+    "offset": 238287360,
+    "size": 1536
+  },
+  {
+    "id": 822,
+    "path": "ui/report/de/top.p2f",
+    "offset": 238288896,
+    "size": 1536
+  },
+  {
+    "id": 823,
+    "path": "ui/report/de/top_obj.p2f",
+    "offset": 238290432,
+    "size": 1024
+  },
+  {
+    "id": 824,
+    "path": "ui/report/de/trophy.p2f",
+    "offset": 238291456,
+    "size": 1536
+  },
+  {
+    "id": 825,
+    "path": "ui/report/de/trophy_obj.p2f",
+    "offset": 238292992,
+    "size": 1024
+  },
+  {
+    "id": 826,
+    "path": "ui/report/en/character.p2f",
+    "offset": 238241792,
+    "size": 1536
+  },
+  {
+    "id": 827,
+    "path": "ui/report/en/character_obj.p2f",
+    "offset": 238243328,
+    "size": 1024
+  },
+  {
+    "id": 828,
+    "path": "ui/report/en/enemy.p2f",
+    "offset": 238244352,
+    "size": 1536
+  },
+  {
+    "id": 829,
+    "path": "ui/report/en/enemy_obj.p2f",
+    "offset": 238245888,
+    "size": 1024
+  },
+  {
+    "id": 830,
+    "path": "ui/report/en/item.p2f",
+    "offset": 238246912,
+    "size": 1536
+  },
+  {
+    "id": 831,
+    "path": "ui/report/en/item_imd.p2f",
+    "offset": 238248448,
+    "size": 1536
+  },
+  {
+    "id": 832,
+    "path": "ui/report/en/story.p2f",
+    "offset": 238249984,
+    "size": 1536
+  },
+  {
+    "id": 833,
+    "path": "ui/report/en/story_obj.p2f",
+    "offset": 238251520,
+    "size": 1024
+  },
+  {
+    "id": 834,
+    "path": "ui/report/en/theater.p2f",
+    "offset": 238252544,
+    "size": 1536
+  },
+  {
+    "id": 835,
+    "path": "ui/report/en/top.p2f",
+    "offset": 238254080,
+    "size": 1536
+  },
+  {
+    "id": 836,
+    "path": "ui/report/en/top_obj.p2f",
+    "offset": 238255616,
+    "size": 1024
+  },
+  {
+    "id": 837,
+    "path": "ui/report/en/trophy.p2f",
+    "offset": 238256640,
+    "size": 1536
+  },
+  {
+    "id": 838,
+    "path": "ui/report/en/trophy_obj.p2f",
+    "offset": 238258176,
+    "size": 1024
+  },
+  {
+    "id": 839,
+    "path": "ui/report/es/character.p2f",
+    "offset": 238311424,
+    "size": 1536
+  },
+  {
+    "id": 840,
+    "path": "ui/report/es/character_obj.p2f",
+    "offset": 238312960,
+    "size": 1024
+  },
+  {
+    "id": 841,
+    "path": "ui/report/es/enemy.p2f",
+    "offset": 238313984,
+    "size": 1536
+  },
+  {
+    "id": 842,
+    "path": "ui/report/es/enemy_obj.p2f",
+    "offset": 238315520,
+    "size": 1024
+  },
+  {
+    "id": 843,
+    "path": "ui/report/es/item.p2f",
+    "offset": 238316544,
+    "size": 1536
+  },
+  {
+    "id": 844,
+    "path": "ui/report/es/item_imd.p2f",
+    "offset": 238318080,
+    "size": 1536
+  },
+  {
+    "id": 845,
+    "path": "ui/report/es/story.p2f",
+    "offset": 238319616,
+    "size": 1536
+  },
+  {
+    "id": 846,
+    "path": "ui/report/es/story_obj.p2f",
+    "offset": 238321152,
+    "size": 1024
+  },
+  {
+    "id": 847,
+    "path": "ui/report/es/theater.p2f",
+    "offset": 238322176,
+    "size": 1536
+  },
+  {
+    "id": 848,
+    "path": "ui/report/es/top.p2f",
+    "offset": 238323712,
+    "size": 1536
+  },
+  {
+    "id": 849,
+    "path": "ui/report/es/top_obj.p2f",
+    "offset": 238325248,
+    "size": 1024
+  },
+  {
+    "id": 850,
+    "path": "ui/report/es/trophy.p2f",
+    "offset": 238326272,
+    "size": 1536
+  },
+  {
+    "id": 851,
+    "path": "ui/report/es/trophy_obj.p2f",
+    "offset": 238327808,
+    "size": 1024
+  },
+  {
+    "id": 852,
+    "path": "ui/report/fr/character.p2f",
+    "offset": 238259200,
+    "size": 1536
+  },
+  {
+    "id": 853,
+    "path": "ui/report/fr/character_obj.p2f",
+    "offset": 238260736,
+    "size": 1024
+  },
+  {
+    "id": 854,
+    "path": "ui/report/fr/enemy.p2f",
+    "offset": 238261760,
+    "size": 1536
+  },
+  {
+    "id": 855,
+    "path": "ui/report/fr/enemy_obj.p2f",
+    "offset": 238263296,
+    "size": 1024
+  },
+  {
+    "id": 856,
+    "path": "ui/report/fr/item.p2f",
+    "offset": 238264320,
+    "size": 1536
+  },
+  {
+    "id": 857,
+    "path": "ui/report/fr/item_imd.p2f",
+    "offset": 238265856,
+    "size": 1536
+  },
+  {
+    "id": 858,
+    "path": "ui/report/fr/story.p2f",
+    "offset": 238267392,
+    "size": 1536
+  },
+  {
+    "id": 859,
+    "path": "ui/report/fr/story_obj.p2f",
+    "offset": 238268928,
+    "size": 1024
+  },
+  {
+    "id": 860,
+    "path": "ui/report/fr/theater.p2f",
+    "offset": 238269952,
+    "size": 1536
+  },
+  {
+    "id": 861,
+    "path": "ui/report/fr/top.p2f",
+    "offset": 238271488,
+    "size": 1536
+  },
+  {
+    "id": 862,
+    "path": "ui/report/fr/top_obj.p2f",
+    "offset": 238273024,
+    "size": 1024
+  },
+  {
+    "id": 863,
+    "path": "ui/report/fr/trophy.p2f",
+    "offset": 238274048,
+    "size": 1536
+  },
+  {
+    "id": 864,
+    "path": "ui/report/fr/trophy_obj.p2f",
+    "offset": 238275584,
+    "size": 1024
+  },
+  {
+    "id": 865,
+    "path": "ui/report/it/character.p2f",
+    "offset": 238294016,
+    "size": 1536
+  },
+  {
+    "id": 866,
+    "path": "ui/report/it/character_obj.p2f",
+    "offset": 238295552,
+    "size": 1024
+  },
+  {
+    "id": 867,
+    "path": "ui/report/it/enemy.p2f",
+    "offset": 238296576,
+    "size": 1536
+  },
+  {
+    "id": 868,
+    "path": "ui/report/it/enemy_obj.p2f",
+    "offset": 238298112,
+    "size": 1024
+  },
+  {
+    "id": 869,
+    "path": "ui/report/it/item.p2f",
+    "offset": 238299136,
+    "size": 1536
+  },
+  {
+    "id": 870,
+    "path": "ui/report/it/item_imd.p2f",
+    "offset": 238300672,
+    "size": 1536
+  },
+  {
+    "id": 871,
+    "path": "ui/report/it/story.p2f",
+    "offset": 238302208,
+    "size": 1536
+  },
+  {
+    "id": 872,
+    "path": "ui/report/it/story_obj.p2f",
+    "offset": 238303744,
+    "size": 1024
+  },
+  {
+    "id": 873,
+    "path": "ui/report/it/theater.p2f",
+    "offset": 238304768,
+    "size": 1536
+  },
+  {
+    "id": 874,
+    "path": "ui/report/it/top.p2f",
+    "offset": 238306304,
+    "size": 1536
+  },
+  {
+    "id": 875,
+    "path": "ui/report/it/top_obj.p2f",
+    "offset": 238307840,
+    "size": 1024
+  },
+  {
+    "id": 876,
+    "path": "ui/report/it/trophy.p2f",
+    "offset": 238308864,
+    "size": 1536
+  },
+  {
+    "id": 877,
+    "path": "ui/report/it/trophy_obj.p2f",
+    "offset": 238310400,
+    "size": 1024
+  },
+  {
+    "id": 878,
+    "path": "ui/report/text/de/character.s.z",
+    "offset": 238139392,
+    "size": 95
+  },
+  {
+    "id": 879,
+    "path": "ui/report/text/de/character_detail.s.z",
+    "offset": 238139904,
+    "size": 7648
+  },
+  {
+    "id": 880,
+    "path": "ui/report/text/de/enemy.s.z",
+    "offset": 238147584,
+    "size": 161
+  },
+  {
+    "id": 881,
+    "path": "ui/report/text/de/enemy_detail.s.z",
+    "offset": 238148096,
+    "size": 5733
+  },
+  {
+    "id": 882,
+    "path": "ui/report/text/de/item.s.z",
+    "offset": 238154240,
+    "size": 285
+  },
+  {
+    "id": 883,
+    "path": "ui/report/text/de/story.s.z",
+    "offset": 238154752,
+    "size": 74
+  },
+  {
+    "id": 884,
+    "path": "ui/report/text/de/story_detail.s.z",
+    "offset": 238155264,
+    "size": 13595
+  },
+  {
+    "id": 885,
+    "path": "ui/report/text/de/story_name.s.z",
+    "offset": 238169088,
+    "size": 210
+  },
+  {
+    "id": 886,
+    "path": "ui/report/text/de/theater.s.z",
+    "offset": 238169600,
+    "size": 69
+  },
+  {
+    "id": 887,
+    "path": "ui/report/text/de/theater_movie.s.z",
+    "offset": 238170112,
+    "size": 284
+  },
+  {
+    "id": 888,
+    "path": "ui/report/text/de/theater_time.s.z",
+    "offset": 238170624,
+    "size": 78
+  },
+  {
+    "id": 889,
+    "path": "ui/report/text/de/top.s.z",
+    "offset": 238171136,
+    "size": 362
+  },
+  {
+    "id": 890,
+    "path": "ui/report/text/de/trophy.s.z",
+    "offset": 238171648,
+    "size": 270
+  },
+  {
+    "id": 891,
+    "path": "ui/report/text/de/trophy_achievement.s.z",
+    "offset": 238172160,
+    "size": 685
+  },
+  {
+    "id": 892,
+    "path": "ui/report/text/de/trophy_detail.s.z",
+    "offset": 238173184,
+    "size": 1045
+  },
+  {
+    "id": 893,
+    "path": "ui/report/text/de/trophy_name.s.z",
+    "offset": 238174720,
+    "size": 493
+  },
+  {
+    "id": 894,
+    "path": "ui/report/text/en/character.s.z",
+    "offset": 238073856,
+    "size": 82
+  },
+  {
+    "id": 895,
+    "path": "ui/report/text/en/character_detail.s.z",
+    "offset": 238074368,
+    "size": 8115
+  },
+  {
+    "id": 896,
+    "path": "ui/report/text/en/enemy.s.z",
+    "offset": 238082560,
+    "size": 164
+  },
+  {
+    "id": 897,
+    "path": "ui/report/text/en/enemy_detail.s.z",
+    "offset": 238083072,
+    "size": 5429
+  },
+  {
+    "id": 898,
+    "path": "ui/report/text/en/item.s.z",
+    "offset": 238088704,
+    "size": 267
+  },
+  {
+    "id": 899,
+    "path": "ui/report/text/en/story.s.z",
+    "offset": 238089216,
+    "size": 66
+  },
+  {
+    "id": 900,
+    "path": "ui/report/text/en/story_detail.s.z",
+    "offset": 238089728,
+    "size": 11885
+  },
+  {
+    "id": 901,
+    "path": "ui/report/text/en/story_name.s.z",
+    "offset": 238102016,
+    "size": 196
+  },
+  {
+    "id": 902,
+    "path": "ui/report/text/en/theater.s.z",
+    "offset": 238102528,
+    "size": 63
+  },
+  {
+    "id": 903,
+    "path": "ui/report/text/en/theater_movie.s.z",
+    "offset": 238103040,
+    "size": 279
+  },
+  {
+    "id": 904,
+    "path": "ui/report/text/en/theater_time.s.z",
+    "offset": 238103552,
+    "size": 78
+  },
+  {
+    "id": 905,
+    "path": "ui/report/text/en/top.s.z",
+    "offset": 238104064,
+    "size": 368
+  },
+  {
+    "id": 906,
+    "path": "ui/report/text/en/trophy.s.z",
+    "offset": 238104576,
+    "size": 273
+  },
+  {
+    "id": 907,
+    "path": "ui/report/text/en/trophy_achievement.s.z",
+    "offset": 238105088,
+    "size": 687
+  },
+  {
+    "id": 908,
+    "path": "ui/report/text/en/trophy_detail.s.z",
+    "offset": 238106112,
+    "size": 962
+  },
+  {
+    "id": 909,
+    "path": "ui/report/text/en/trophy_name.s.z",
+    "offset": 238107136,
+    "size": 484
+  },
+  {
+    "id": 910,
+    "path": "ui/report/text/es/character.s.z",
+    "offset": 238209024,
+    "size": 77
+  },
+  {
+    "id": 911,
+    "path": "ui/report/text/es/character_detail.s.z",
+    "offset": 238209536,
+    "size": 7232
+  },
+  {
+    "id": 912,
+    "path": "ui/report/text/es/enemy.s.z",
+    "offset": 238217216,
+    "size": 197
+  },
+  {
+    "id": 913,
+    "path": "ui/report/text/es/enemy_detail.s.z",
+    "offset": 238217728,
+    "size": 5049
+  },
+  {
+    "id": 914,
+    "path": "ui/report/text/es/item.s.z",
+    "offset": 238222848,
+    "size": 263
+  },
+  {
+    "id": 915,
+    "path": "ui/report/text/es/story.s.z",
+    "offset": 238223360,
+    "size": 62
+  },
+  {
+    "id": 916,
+    "path": "ui/report/text/es/story_detail.s.z",
+    "offset": 238223872,
+    "size": 12104
+  },
+  {
+    "id": 917,
+    "path": "ui/report/text/es/story_name.s.z",
+    "offset": 238236160,
+    "size": 185
+  },
+  {
+    "id": 918,
+    "path": "ui/report/text/es/theater.s.z",
+    "offset": 238236672,
+    "size": 82
+  },
+  {
+    "id": 919,
+    "path": "ui/report/text/es/theater_movie.s.z",
+    "offset": 238237184,
+    "size": 258
+  },
+  {
+    "id": 920,
+    "path": "ui/report/text/es/theater_time.s.z",
+    "offset": 238237696,
+    "size": 78
+  },
+  {
+    "id": 921,
+    "path": "ui/report/text/es/top.s.z",
+    "offset": 238238208,
+    "size": 360
+  },
+  {
+    "id": 922,
+    "path": "ui/report/text/es/trophy.s.z",
+    "offset": 238238720,
+    "size": 291
+  },
+  {
+    "id": 923,
+    "path": "ui/report/text/es/trophy_achievement.s.z",
+    "offset": 238239232,
+    "size": 677
+  },
+  {
+    "id": 924,
+    "path": "ui/report/text/es/trophy_detail.s.z",
+    "offset": 238240256,
+    "size": 945
+  },
+  {
+    "id": 925,
+    "path": "ui/report/text/es/trophy_name.s.z",
+    "offset": 238241280,
+    "size": 457
+  },
+  {
+    "id": 926,
+    "path": "ui/report/text/fr/character.s.z",
+    "offset": 238107648,
+    "size": 87
+  },
+  {
+    "id": 927,
+    "path": "ui/report/text/fr/character_detail.s.z",
+    "offset": 238108160,
+    "size": 8104
+  },
+  {
+    "id": 928,
+    "path": "ui/report/text/fr/enemy.s.z",
+    "offset": 238116352,
+    "size": 170
+  },
+  {
+    "id": 929,
+    "path": "ui/report/text/fr/enemy_detail.s.z",
+    "offset": 238116864,
+    "size": 4657
+  },
+  {
+    "id": 930,
+    "path": "ui/report/text/fr/item.s.z",
+    "offset": 238121984,
+    "size": 254
+  },
+  {
+    "id": 931,
+    "path": "ui/report/text/fr/story.s.z",
+    "offset": 238122496,
+    "size": 65
+  },
+  {
+    "id": 932,
+    "path": "ui/report/text/fr/story_detail.s.z",
+    "offset": 238123008,
+    "size": 10564
+  },
+  {
+    "id": 933,
+    "path": "ui/report/text/fr/story_name.s.z",
+    "offset": 238133760,
+    "size": 199
+  },
+  {
+    "id": 934,
+    "path": "ui/report/text/fr/theater.s.z",
+    "offset": 238134272,
+    "size": 65
+  },
+  {
+    "id": 935,
+    "path": "ui/report/text/fr/theater_movie.s.z",
+    "offset": 238134784,
+    "size": 285
+  },
+  {
+    "id": 936,
+    "path": "ui/report/text/fr/theater_time.s.z",
+    "offset": 238135296,
+    "size": 78
+  },
+  {
+    "id": 937,
+    "path": "ui/report/text/fr/top.s.z",
+    "offset": 238135808,
+    "size": 331
+  },
+  {
+    "id": 938,
+    "path": "ui/report/text/fr/trophy.s.z",
+    "offset": 238136320,
+    "size": 252
+  },
+  {
+    "id": 939,
+    "path": "ui/report/text/fr/trophy_achievement.s.z",
+    "offset": 238136832,
+    "size": 710
+  },
+  {
+    "id": 940,
+    "path": "ui/report/text/fr/trophy_detail.s.z",
+    "offset": 238137856,
+    "size": 941
+  },
+  {
+    "id": 941,
+    "path": "ui/report/text/fr/trophy_name.s.z",
+    "offset": 238138880,
+    "size": 419
+  },
+  {
+    "id": 942,
+    "path": "ui/report/text/it/character.s.z",
+    "offset": 238175232,
+    "size": 68
+  },
+  {
+    "id": 943,
+    "path": "ui/report/text/it/character_detail.s.z",
+    "offset": 238175744,
+    "size": 7122
+  },
+  {
+    "id": 944,
+    "path": "ui/report/text/it/enemy.s.z",
+    "offset": 238182912,
+    "size": 166
+  },
+  {
+    "id": 945,
+    "path": "ui/report/text/it/enemy_detail.s.z",
+    "offset": 238183424,
+    "size": 4974
+  },
+  {
+    "id": 946,
+    "path": "ui/report/text/it/item.s.z",
+    "offset": 238188544,
+    "size": 245
+  },
+  {
+    "id": 947,
+    "path": "ui/report/text/it/story.s.z",
+    "offset": 238189056,
+    "size": 69
+  },
+  {
+    "id": 948,
+    "path": "ui/report/text/it/story_detail.s.z",
+    "offset": 238189568,
+    "size": 12637
+  },
+  {
+    "id": 949,
+    "path": "ui/report/text/it/story_name.s.z",
+    "offset": 238202368,
+    "size": 186
+  },
+  {
+    "id": 950,
+    "path": "ui/report/text/it/theater.s.z",
+    "offset": 238202880,
+    "size": 52
+  },
+  {
+    "id": 951,
+    "path": "ui/report/text/it/theater_movie.s.z",
+    "offset": 238203392,
+    "size": 301
+  },
+  {
+    "id": 952,
+    "path": "ui/report/text/it/theater_time.s.z",
+    "offset": 238203904,
+    "size": 78
+  },
+  {
+    "id": 953,
+    "path": "ui/report/text/it/top.s.z",
+    "offset": 238204416,
+    "size": 282
+  },
+  {
+    "id": 954,
+    "path": "ui/report/text/it/trophy.s.z",
+    "offset": 238204928,
+    "size": 260
+  },
+  {
+    "id": 955,
+    "path": "ui/report/text/it/trophy_achievement.s.z",
+    "offset": 238205440,
+    "size": 676
+  },
+  {
+    "id": 956,
+    "path": "ui/report/text/it/trophy_detail.s.z",
+    "offset": 238206464,
+    "size": 1055
+  },
+  {
+    "id": 957,
+    "path": "ui/report/text/it/trophy_name.s.z",
+    "offset": 238208000,
+    "size": 545
+  },
+  {
+    "id": 958,
+    "path": "wf/box.pak",
+    "offset": 212860416,
+    "size": 608
+  },
+  {
+    "id": 959,
+    "path": "wf/cylinder.pak",
+    "offset": 212861440,
+    "size": 800
+  },
+  {
+    "id": 960,
+    "path": "wf/sphere.pak",
+    "offset": 212862464,
+    "size": 2560
+  },
+  {
+    "id": 961,
+    "path": "wxc/sch.p2",
+    "offset": 230282752,
+    "size": 105984
+  },
+  {
+    "id": 962,
+    "path": "wxc/sch_de.p2",
+    "offset": 230388736,
+    "size": 340992
+  },
+  {
+    "id": 963,
+    "path": "wxc/sch_en.p2",
+    "offset": 230729728,
+    "size": 342016
+  },
+  {
+    "id": 964,
+    "path": "wxc/sch_es.p2",
+    "offset": 231071744,
+    "size": 340480
+  },
+  {
+    "id": 965,
+    "path": "wxc/sch_fr.p2",
+    "offset": 231412224,
+    "size": 345088
+  },
+  {
+    "id": 966,
+    "path": "wxc/sch_it.p2",
+    "offset": 231757312,
+    "size": 338944
+  },
+  {
+    "id": 967,
+    "path": "wxc/scr_de.s.z",
+    "offset": 232096256,
+    "size": 976
+  },
+  {
+    "id": 968,
+    "path": "wxc/scr_en.s.z",
+    "offset": 232097280,
+    "size": 940
+  },
+  {
+    "id": 969,
+    "path": "wxc/scr_es.s.z",
+    "offset": 232098304,
+    "size": 959
+  },
+  {
+    "id": 970,
+    "path": "wxc/scr_fr.s.z",
+    "offset": 232099328,
+    "size": 913
+  },
+  {
+    "id": 971,
+    "path": "wxc/scr_it.s.z",
+    "offset": 232100352,
+    "size": 890
+  },
+  {
+    "id": 972,
+    "path": "wxc/wla.p2",
+    "offset": 232101376,
+    "size": 53248
+  },
+  {
+    "id": 973,
+    "path": "wxc/wlal1_de.pobj.z",
+    "offset": 232154624,
+    "size": 2638
+  },
+  {
+    "id": 974,
+    "path": "wxc/wlal1_en.pobj.z",
+    "offset": 232157696,
+    "size": 2743
+  },
+  {
+    "id": 975,
+    "path": "wxc/wlal1_es.pobj.z",
+    "offset": 232160768,
+    "size": 2785
+  },
+  {
+    "id": 976,
+    "path": "wxc/wlal1_fr.pobj.z",
+    "offset": 232163840,
+    "size": 2753
+  },
+  {
+    "id": 977,
+    "path": "wxc/wlal1_it.pobj.z",
+    "offset": 232166912,
+    "size": 2685
+  },
+  {
+    "id": 978,
+    "path": "wxc/wlau1_de.pobj.z",
+    "offset": 232169984,
+    "size": 1502
+  },
+  {
+    "id": 979,
+    "path": "wxc/wlau1_en.pobj.z",
+    "offset": 232171520,
+    "size": 1479
+  },
+  {
+    "id": 980,
+    "path": "wxc/wlau1_es.pobj.z",
+    "offset": 232173056,
+    "size": 1446
+  },
+  {
+    "id": 981,
+    "path": "wxc/wlau1_fr.pobj.z",
+    "offset": 232174592,
+    "size": 1486
+  },
+  {
+    "id": 982,
+    "path": "wxc/wlau1_it.pobj.z",
+    "offset": 232176128,
+    "size": 1421
+  },
+  {
+    "id": 983,
+    "path": "wxc/wlau_de.pbg.z",
+    "offset": 232177664,
+    "size": 1955
+  },
+  {
+    "id": 984,
+    "path": "wxc/wlau_en.pbg.z",
+    "offset": 232179712,
+    "size": 1944
+  },
+  {
+    "id": 985,
+    "path": "wxc/wlau_es.pbg.z",
+    "offset": 232181760,
+    "size": 2001
+  },
+  {
+    "id": 986,
+    "path": "wxc/wlau_fr.pbg.z",
+    "offset": 232183808,
+    "size": 1992
+  },
+  {
+    "id": 987,
+    "path": "wxc/wlau_it.pbg.z",
+    "offset": 232185856,
+    "size": 2011
+  },
+  {
+    "id": 988,
+    "path": "wxc/wld.p2",
+    "offset": 232187904,
+    "size": 24064
+  },
+  {
+    "id": 989,
+    "path": "wxc/wld_back.p2",
+    "offset": 232211968,
+    "size": 26112
+  },
+  {
+    "id": 990,
+    "path": "wxc/wld_bar.p2",
+    "offset": 232238080,
+    "size": 40448
+  },
+  {
+    "id": 991,
+    "path": "wxc/wld_de.p2",
+    "offset": 232278528,
+    "size": 17408
+  },
+  {
+    "id": 992,
+    "path": "wxc/wld_de_back.p2",
+    "offset": 232295936,
+    "size": 28672
+  },
+  {
+    "id": 993,
+    "path": "wxc/wld_de_bar.p2",
+    "offset": 232324608,
+    "size": 41472
+  },
+  {
+    "id": 994,
+    "path": "wxc/wld_en.p2",
+    "offset": 232366080,
+    "size": 17408
+  },
+  {
+    "id": 995,
+    "path": "wxc/wld_en_back.p2",
+    "offset": 232383488,
+    "size": 25088
+  },
+  {
+    "id": 996,
+    "path": "wxc/wld_en_bar.p2",
+    "offset": 232408576,
+    "size": 41472
+  },
+  {
+    "id": 997,
+    "path": "wxc/wld_es.p2",
+    "offset": 232450048,
+    "size": 17408
+  },
+  {
+    "id": 998,
+    "path": "wxc/wld_es_back.p2",
+    "offset": 232467456,
+    "size": 29696
+  },
+  {
+    "id": 999,
+    "path": "wxc/wld_es_bar.p2",
+    "offset": 232497152,
+    "size": 41472
+  },
+  {
+    "id": 1000,
+    "path": "wxc/wld_fr.p2",
+    "offset": 232538624,
+    "size": 17408
+  },
+  {
+    "id": 1001,
+    "path": "wxc/wld_fr_back.p2",
+    "offset": 232556032,
+    "size": 25600
+  },
+  {
+    "id": 1002,
+    "path": "wxc/wld_fr_bar.p2",
+    "offset": 232581632,
+    "size": 40448
+  },
+  {
+    "id": 1003,
+    "path": "wxc/wld_it.p2",
+    "offset": 232622080,
+    "size": 17408
+  },
+  {
+    "id": 1004,
+    "path": "wxc/wld_it_back.p2",
+    "offset": 232639488,
+    "size": 28672
+  },
+  {
+    "id": 1005,
+    "path": "wxc/wld_it_bar.p2",
+    "offset": 232668160,
+    "size": 41472
+  },
+  {
+    "id": 1006,
+    "path": "wxc/wldl1_de.pobj.z",
+    "offset": 232709632,
+    "size": 1936
+  },
+  {
+    "id": 1007,
+    "path": "wxc/wldl1_en.pobj.z",
+    "offset": 232711680,
+    "size": 1726
+  },
+  {
+    "id": 1008,
+    "path": "wxc/wldl1_es.pobj.z",
+    "offset": 232713728,
+    "size": 2017
+  },
+  {
+    "id": 1009,
+    "path": "wxc/wldl1_fr.pobj.z",
+    "offset": 232715776,
+    "size": 1643
+  },
+  {
+    "id": 1010,
+    "path": "wxc/wldl1_it.pobj.z",
+    "offset": 232717824,
+    "size": 1626
+  },
+  {
+    "id": 1011,
+    "path": "wxc/wldu1_de.pobj.z",
+    "offset": 232719872,
+    "size": 376
+  },
+  {
+    "id": 1012,
+    "path": "wxc/wldu1_en.pobj.z",
+    "offset": 232720384,
+    "size": 387
+  },
+  {
+    "id": 1013,
+    "path": "wxc/wldu1_es.pobj.z",
+    "offset": 232720896,
+    "size": 322
+  },
+  {
+    "id": 1014,
+    "path": "wxc/wldu1_fr.pobj.z",
+    "offset": 232721408,
+    "size": 387
+  },
+  {
+    "id": 1015,
+    "path": "wxc/wldu1_it.pobj.z",
+    "offset": 232721920,
+    "size": 361
+  },
+  {
+    "id": 1016,
+    "path": "wxc/wle.p2",
+    "offset": 232722432,
+    "size": 37888
+  },
+  {
+    "id": 1017,
+    "path": "wxc/wlel1_de.pobj.z",
+    "offset": 232760320,
+    "size": 886
+  },
+  {
+    "id": 1018,
+    "path": "wxc/wlel1_en.pobj.z",
+    "offset": 232761344,
+    "size": 634
+  },
+  {
+    "id": 1019,
+    "path": "wxc/wlel1_es.pobj.z",
+    "offset": 232762368,
+    "size": 689
+  },
+  {
+    "id": 1020,
+    "path": "wxc/wlel1_fr.pobj.z",
+    "offset": 232763392,
+    "size": 812
+  },
+  {
+    "id": 1021,
+    "path": "wxc/wlel1_it.pobj.z",
+    "offset": 232764416,
+    "size": 678
+  },
+  {
+    "id": 1022,
+    "path": "wxc/wleu1_de.pobj.z",
+    "offset": 232765440,
+    "size": 687
+  },
+  {
+    "id": 1023,
+    "path": "wxc/wleu1_en.pobj.z",
+    "offset": 232766464,
+    "size": 612
+  },
+  {
+    "id": 1024,
+    "path": "wxc/wleu1_es.pobj.z",
+    "offset": 232767488,
+    "size": 691
+  },
+  {
+    "id": 1025,
+    "path": "wxc/wleu1_fr.pobj.z",
+    "offset": 232768512,
+    "size": 606
+  },
+  {
+    "id": 1026,
+    "path": "wxc/wleu1_it.pobj.z",
+    "offset": 232769536,
+    "size": 643
+  },
+  {
+    "id": 1027,
+    "path": "wxc/wlf.p2",
+    "offset": 232770560,
+    "size": 16384
+  },
+  {
+    "id": 1028,
+    "path": "wxc/wlfu1_de.pobj.z",
+    "offset": 232786944,
+    "size": 2069
+  },
+  {
+    "id": 1029,
+    "path": "wxc/wlfu1_en.pobj.z",
+    "offset": 232789504,
+    "size": 2061
+  },
+  {
+    "id": 1030,
+    "path": "wxc/wlfu1_es.pobj.z",
+    "offset": 232792064,
+    "size": 2223
+  },
+  {
+    "id": 1031,
+    "path": "wxc/wlfu1_fr.pobj.z",
+    "offset": 232794624,
+    "size": 2084
+  },
+  {
+    "id": 1032,
+    "path": "wxc/wlfu1_it.pobj.z",
+    "offset": 232797184,
+    "size": 2139
+  },
+  {
+    "id": 1033,
+    "path": "wxc/wli.p2",
+    "offset": 232799744,
+    "size": 10240
+  },
+  {
+    "id": 1034,
+    "path": "wxc/wliu1_de.pobj.z",
+    "offset": 232809984,
+    "size": 2306
+  },
+  {
+    "id": 1035,
+    "path": "wxc/wliu1_en.pobj.z",
+    "offset": 232812544,
+    "size": 1516
+  },
+  {
+    "id": 1036,
+    "path": "wxc/wliu1_es.pobj.z",
+    "offset": 232814080,
+    "size": 1499
+  },
+  {
+    "id": 1037,
+    "path": "wxc/wliu1_fr.pobj.z",
+    "offset": 232815616,
+    "size": 1553
+  },
+  {
+    "id": 1038,
+    "path": "wxc/wliu1_it.pobj.z",
+    "offset": 232817664,
+    "size": 1326
+  },
+  {
+    "id": 1039,
+    "path": "wxc/wlm.p2",
+    "offset": 232819200,
+    "size": 52736
+  },
+  {
+    "id": 1040,
+    "path": "wxc/wlm2_de.s.z",
+    "offset": 232871936,
+    "size": 20
+  },
+  {
+    "id": 1041,
+    "path": "wxc/wlm2_en.s.z",
+    "offset": 232872448,
+    "size": 20
+  },
+  {
+    "id": 1042,
+    "path": "wxc/wlm2_es.s.z",
+    "offset": 232872960,
+    "size": 20
+  },
+  {
+    "id": 1043,
+    "path": "wxc/wlm2_fr.s.z",
+    "offset": 232873472,
+    "size": 20
+  },
+  {
+    "id": 1044,
+    "path": "wxc/wlm2_it.s.z",
+    "offset": 232873984,
+    "size": 20
+  },
+  {
+    "id": 1045,
+    "path": "wxc/wlm3_de.s.z",
+    "offset": 232874496,
+    "size": 21
+  },
+  {
+    "id": 1046,
+    "path": "wxc/wlm3_en.s.z",
+    "offset": 232875008,
+    "size": 14976
+  },
+  {
+    "id": 1047,
+    "path": "wxc/wlm3_es.s.z",
+    "offset": 232890368,
+    "size": 21
+  },
+  {
+    "id": 1048,
+    "path": "wxc/wlm3_fr.s.z",
+    "offset": 232890880,
+    "size": 21
+  },
+  {
+    "id": 1049,
+    "path": "wxc/wlm3_it.s.z",
+    "offset": 232891392,
+    "size": 21
+  },
+  {
+    "id": 1050,
+    "path": "wxc/wlm_de.s.z",
+    "offset": 232891904,
+    "size": 2651
+  },
+  {
+    "id": 1051,
+    "path": "wxc/wlm_en.s.z",
+    "offset": 232894976,
+    "size": 2788
+  },
+  {
+    "id": 1052,
+    "path": "wxc/wlm_es.s.z",
+    "offset": 232898048,
+    "size": 2802
+  },
+  {
+    "id": 1053,
+    "path": "wxc/wlm_fr.s.z",
+    "offset": 232901120,
+    "size": 2570
+  },
+  {
+    "id": 1054,
+    "path": "wxc/wlm_it.s.z",
+    "offset": 232904192,
+    "size": 2820
+  },
+  {
+    "id": 1055,
+    "path": "wxc/wlml1_de.pobj.z",
+    "offset": 232907264,
+    "size": 4912
+  },
+  {
+    "id": 1056,
+    "path": "wxc/wlml1_en.pobj.z",
+    "offset": 232912384,
+    "size": 4911
+  },
+  {
+    "id": 1057,
+    "path": "wxc/wlml1_es.pobj.z",
+    "offset": 232917504,
+    "size": 4948
+  },
+  {
+    "id": 1058,
+    "path": "wxc/wlml1_fr.pobj.z",
+    "offset": 232922624,
+    "size": 4946
+  },
+  {
+    "id": 1059,
+    "path": "wxc/wlml1_it.pobj.z",
+    "offset": 232927744,
+    "size": 4946
+  },
+  {
+    "id": 1060,
+    "path": "wxc/wlml_de.pbg.z",
+    "offset": 232932864,
+    "size": 14680
+  },
+  {
+    "id": 1061,
+    "path": "wxc/wlml_en.pbg.z",
+    "offset": 232947712,
+    "size": 14727
+  },
+  {
+    "id": 1062,
+    "path": "wxc/wlml_es.pbg.z",
+    "offset": 232962560,
+    "size": 14923
+  },
+  {
+    "id": 1063,
+    "path": "wxc/wlml_fr.pbg.z",
+    "offset": 232977920,
+    "size": 14778
+  },
+  {
+    "id": 1064,
+    "path": "wxc/wlml_it.pbg.z",
+    "offset": 232992768,
+    "size": 14778
+  },
+  {
+    "id": 1065,
+    "path": "wxc/wlmu1_de.pobj.z",
+    "offset": 233007616,
+    "size": 358
+  },
+  {
+    "id": 1066,
+    "path": "wxc/wlmu1_en.pobj.z",
+    "offset": 233008128,
+    "size": 373
+  },
+  {
+    "id": 1067,
+    "path": "wxc/wlmu1_es.pobj.z",
+    "offset": 233008640,
+    "size": 390
+  },
+  {
+    "id": 1068,
+    "path": "wxc/wlmu1_fr.pobj.z",
+    "offset": 233009152,
+    "size": 373
+  },
+  {
+    "id": 1069,
+    "path": "wxc/wlmu1_it.pobj.z",
+    "offset": 233009664,
+    "size": 395
+  },
+  {
+    "id": 1070,
+    "path": "wxc/wls.p2",
+    "offset": 233010176,
+    "size": 53760
+  },
+  {
+    "id": 1071,
+    "path": "wxc/avt/01.p2",
+    "offset": 233063936,
+    "size": 15872
+  },
+  {
+    "id": 1072,
+    "path": "wxc/avt/02.p2",
+    "offset": 233079808,
+    "size": 3072
+  },
+  {
+    "id": 1073,
+    "path": "wxc/avt/03.p2",
+    "offset": 233082880,
+    "size": 17408
+  },
+  {
+    "id": 1074,
+    "path": "wxc/avt/04.p2",
+    "offset": 233100288,
+    "size": 130560
+  },
+  {
+    "id": 1075,
+    "path": "wxc/avt/05.p2",
+    "offset": 233230848,
+    "size": 8704
+  },
+  {
+    "id": 1076,
+    "path": "wxc/avt/06.p2",
+    "offset": 233239552,
+    "size": 6144
+  },
+  {
+    "id": 1077,
+    "path": "wxc/avt/07.p2",
+    "offset": 233245696,
+    "size": 31744
+  },
+  {
+    "id": 1078,
+    "path": "wxc/avt/08.p2",
+    "offset": 233277440,
+    "size": 192512
+  },
+  {
+    "id": 1079,
+    "path": "wxc/avt/09.p2",
+    "offset": 233469952,
+    "size": 89088
+  },
+  {
+    "id": 1080,
+    "path": "wxc/avt/10.p2",
+    "offset": 233559040,
+    "size": 97792
+  },
+  {
+    "id": 1081,
+    "path": "wxc/avt/11.p2",
+    "offset": 233656832,
+    "size": 100352
+  },
+  {
+    "id": 1082,
+    "path": "wxc/avt/12.p2",
+    "offset": 233757184,
+    "size": 48640
+  },
+  {
+    "id": 1083,
+    "path": "wxc/avt/13.p2",
+    "offset": 233805824,
+    "size": 27648
+  },
+  {
+    "id": 1084,
+    "path": "wxc/avt/14.p2",
+    "offset": 233833472,
+    "size": 50688
+  },
+  {
+    "id": 1085,
+    "path": "wxc/avt/15.p2",
+    "offset": 233884160,
+    "size": 5632
+  },
+  {
+    "id": 1086,
+    "path": "wxc/avt/16.p2",
+    "offset": 233889792,
+    "size": 3072
+  },
+  {
+    "id": 1087,
+    "path": "wxc/avt/17.p2",
+    "offset": 233892864,
+    "size": 83456
+  },
+  {
+    "id": 1088,
+    "path": "wxc/avt/18.p2",
+    "offset": 233976320,
+    "size": 80896
+  },
+  {
+    "id": 1089,
+    "path": "wxc/avt/20.p2",
+    "offset": 234057216,
+    "size": 16384
+  },
+  {
+    "id": 1090,
+    "path": "wxc/avt/avt.p2",
+    "offset": 234073600,
+    "size": 6656
+  }
+]
