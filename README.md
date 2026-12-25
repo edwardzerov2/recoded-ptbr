@@ -19,7 +19,7 @@ As oito falas recuperadas da cena do diário do Grilo Falante e suas repetiçõe
 
 Ainda é possível encontrar frases estranhas, resquícios de espanhol, textos que não cabem nos balões e outras pequenas atrocidades linguísticas.
 
-A boa notícia é que a tradução já funciona no melonDS. Agora começa a parte divertida: revisar tudo.
+A boa notícia é que a tradução já funciona. Agora começa a parte divertida: revisar tudo.
 
 ## O que falta?
 
